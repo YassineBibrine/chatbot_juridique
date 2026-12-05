@@ -48,3 +48,26 @@ guess legal corrections. The comparison CSV records exact and whitespace-
 folded page matches; the review CSV lists lines with likely OCR artifacts.
 Source extracts can still contain PDF/OCR errors, so verify uncertain legal
 text against the PDF itself.
+
+## Chunking cleaned legal documents
+
+Chunk a single cleaned text file into article-level JSONL records:
+
+```powershell
+python chunk_cleaned_corpus.py "jarida_extracted\cleaned_text\cleaned_corpus\member_4.cleaned.txt" --output "chunks\member_4_sample.jsonl"
+```
+
+The script preserves article numbers, source references, detected headings,
+language, and available page ranges. Structural Markdown headings are stored
+as metadata rather than included in article text, and tracks each `Source`
+block independently when an input contains multiple documents. Only article
+content is chunked; unattached footnotes and index material are not included.
+OCR page labels such as `SOURCE : page53_corrigee.txt` and their equals-sign
+separators are omitted from chunk text.
+Titles and unattached introductions for new legal instruments end the preceding
+article rather than being included in its text. Formal publication and
+signature lines are omitted, while operative article wording is preserved.
+Repealed-only provisions are retained as status chunks. It can split unusually
+long articles with configurable overlap. Adjust `--max-chars` and
+`--overlap-chars` if needed. Use `--exclude-repealed` to omit repeal-marker-only
+records from a specific output.
