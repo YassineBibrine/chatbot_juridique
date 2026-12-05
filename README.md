@@ -60,8 +60,9 @@ python chunk_cleaned_corpus.py "jarida_extracted\cleaned_text\cleaned_corpus\mem
 The script preserves article numbers, source references, detected headings,
 language, and available page ranges. Structural Markdown headings are stored
 as metadata rather than included in article text, and tracks each `Source`
-block independently when an input contains multiple documents. Only article
-content is chunked; unattached footnotes and index material are not included.
+block independently when an input contains multiple documents, including
+Markdown-formatted `Source` headers. Only article content is chunked;
+unattached footnotes and index material are not included.
 OCR page labels such as `SOURCE : page53_corrigee.txt` and their equals-sign
 separators are omitted from chunk text.
 Titles and unattached introductions for new legal instruments end the preceding

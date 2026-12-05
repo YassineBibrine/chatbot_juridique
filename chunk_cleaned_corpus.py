@@ -50,7 +50,8 @@ MARKDOWN_RULE_RE = re.compile(r"(?:-{3,}|_{3,}|\*{3,})")
 REPEALED_MARKER_RE = re.compile(r"^[\s*_()（）.،؛]*نسخت?[\s*_()（）.،؛]*$")
 
 SOURCE_RE = re.compile(
-    r"^---\s*Source\s*:\s*(.*?)\s*\|\s*Pages?\s+(.+?)\s*---\s*$",
+    r"^\s*(?:#{1,6}\s*)?(?:---\s*)?Source\s*:\s*`?([^`|]+?)`?"
+    r"\s*\|\s*Pages?\s+(.+?)\s*(?:---)?\s*$",
     re.IGNORECASE,
 )
 PAGE_SOURCE_RE = re.compile(r"^SOURCE\s*:\s*.+$", re.IGNORECASE)
