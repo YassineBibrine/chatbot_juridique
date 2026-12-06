@@ -135,6 +135,7 @@ def write_chunk_index(root: Path, output_path: Path) -> dict:
         "language",
     )
     missing_records = []
+    chunk_records = []
     chunk_count = 0
 
     with output_path.open("w", encoding="utf-8", newline="\n") as output_file:
@@ -156,9 +157,16 @@ def write_chunk_index(root: Path, output_path: Path) -> dict:
                     "text_length": len(chunk.get("text") or ""),
                     **{field: metadata.get(field) for field in metadata_fields},
                 }
-                output_file.write(json.dumps(index_record, ensure_ascii=False) + "\n")
+                chunk_records.append(index_record)
+                output_file.write(
+                    json.dumps(index_record, ensure_ascii=False) + "\n"
+                )
 
-                missing = [field for field in required_fields if metadata.get(field) in (None, "")]
+                missing = [
+                    field
+                    for field in required_fields
+                    if metadata.get(field) in (None, "")
+                ]
                 if missing:
                     missing_records.append(
                         {
@@ -169,7 +177,11 @@ def write_chunk_index(root: Path, output_path: Path) -> dict:
                         }
                     )
 
-    return {"chunk_count": chunk_count, "missing_records": missing_records}
+    return {
+        "chunk_count": chunk_count,
+        "missing_records": missing_records,
+        "chunk_records": chunk_records,
+    }
 
 
 def main() -> None:
@@ -188,11 +200,7 @@ def main() -> None:
 
     records = inventory_documents(root)
     documents_csv = output_dir / "documents.csv"
-    documents_jsonl = output_dir / "documents.jsonl"
     write_documents_csv(documents_csv, records)
-    with documents_jsonl.open("w", encoding="utf-8", newline="\n") as output_file:
-        for record in records:
-            output_file.write(json.dumps(record, ensure_ascii=False) + "\n")
 
     chunk_index = output_dir / "chunk_metadata_index.jsonl"
     chunk_report = write_chunk_index(root, chunk_index)
@@ -221,9 +229,30 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    consolidated_metadata = output_dir / "all_metadata.json"
+    consolidated_metadata.write_text(
+        json.dumps(
+            {
+                "summary": {
+                    "document_count": len(records),
+                    "chunk_count": chunk_report["chunk_count"],
+                    "chunks_with_missing_required_metadata": len(
+                        chunk_report["missing_records"]
+                    ),
+                },
+                "documents": records,
+                "chunks": chunk_report["chunk_records"],
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
     print(f"Document catalog: {documents_csv}")
-    print(f"Document JSONL: {documents_jsonl}")
     print(f"Chunk metadata index: {chunk_index}")
+    print(f"Consolidated metadata: {consolidated_metadata}")
     print(f"Missing metadata report: {missing_csv}")
     print(f"Extraction report: {report}")
 

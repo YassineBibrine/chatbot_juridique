@@ -2,5 +2,5 @@ Metadata extraction report
 Documents discovered: 14
 Documents with extracted text: 14
 Documents missing extracted text: 0
-Chunks indexed: 1059
+Chunks indexed: 1428
 Chunks with missing metadata fields: 0
