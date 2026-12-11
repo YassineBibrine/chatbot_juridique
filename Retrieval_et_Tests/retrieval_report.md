@@ -2,8 +2,6 @@
 
 ## Configuration
 
-- Backend : `chroma` – métrique : `cosine`
-- Modèle d'embedding : `BAAI/bge-m3` (préfixe requête : `''`)
 - Nombre de questions : 26
 
 ## Résultats par valeur de K
