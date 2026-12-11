@@ -1,91 +1,40 @@
-# chatbot_juridique
+# Groupe 3 – Retrieval et tests (Personne 6)
 
-## Extracting PDF text
+## Fichiers
+- `retriever.py` : module réutilisable (`Retriever.retrieve(question, k, filters)`), backends ChromaDB et FAISS.
+- `evaluate.py` : calcule Hit@K, Recall@K, Precision@K, MRR pour plusieurs K et génère le rapport `.md`.
+- `test_set.json` : jeu de questions + sources attendues (à remplir avec 20–30 vraies questions).
 
-Install PyMuPDF with `python -m pip install pymupdf`, then run:
+## À demander au Groupe 2 (handover)
+1. Chemin de la base + nom de collection (ou fichier `.faiss` + `chunks.jsonl`).
+2. Nom exact du modèle d'embedding + préfixes (`query:` pour e5) + normalisation.
+3. Métrique de similarité (cosine / l2 / ip).
+4. Noms exacts des champs de métadonnées → adapter `METADATA_KEYS` dans `retriever.py`.
 
-```powershell
-python extract_pdfs.py
-```
+## Installation
+    pip install chromadb sentence-transformers numpy   # + faiss-cpu si FAISS
 
-The script reads PDFs from `Data PDF` and `update files`, writing UTF-8 text
-files with page markers to `extracted_text` and `jarida_extracted`,
-respectively. It applies basic whitespace cleanup; the 02.24 document also
-gets paragraph formatting cleanup. This does not correct OCR or Arabic reading
-order, so verify extracted legal text against its source PDF.
+## Utilisation
+    python retriever.py "Quel est le délai de préavis ?" -k 5 --db ./chroma_db --collection legal_chunks
+    python evaluate.py --test-set test_set.json --ks 1 3 5 10 --out retrieval_report
 
-## Safely cleaning extracted text
+## Plan de travail conseillé
+1. Tester `retrieve()` à la main sur 5 questions (échantillon réduit d'abord).
+2. Écrire le jeu de test : 20–30 questions variées (article précis, multi-articles, langage courant, FR/AR si les deux existent), en identifiant à la main les articles attendus.
+3. Lancer `evaluate.py`, choisir K (compromis Recall vs bruit).
+4. Compléter les sections « Analyse » et « Recommandations » du rapport avec exemples bons/mauvais.
+5. Si les résultats sont faibles : filtres métadonnées, hybride BM25 + vectoriel, reranking, ou retour vers Groupe 1 (chunking).
 
-Run the cleaner on an extracted text file to create a separate cleaned copy and
-a CSV of lines that may need manual review:
+## Configuration réelle (d'après les fichiers du Groupe 2)
+- Modèle : `BAAI/bge-m3` (1024 dim, vecteurs normalisés, pas de préfixe de requête)
+- Base : ChromaDB `vector_store/chroma_db`, collection `code_travail_bge_m3`, métrique cosinus, 1428 chunks
+- Métadonnées : source_file, source_reference, document_title, law_name, article_number, chapter, section, language, page_range
 
-```powershell
-python clean_text.py "jarida_extracted\cleaning_assignments_all\member_4.txt"
-```
-
-By default, this creates `member_4.cleaned.txt` and `member_4.review.csv`
-beside the input file. The cleaner normalizes Unicode and spacing while
-preserving line breaks, page markers, and legal wording. It does not repair
-OCR errors; use the CSV to review lines with possible OCR artifacts against
-the source PDF. Custom paths can be supplied with `--output` and `--report`.
-
-## Cleaning a page-assigned document against its source extracts
-
-For assignments containing `--- Source: ... | Pages ... ---` headers, rebuild
-the page text directly from the referenced extracted source files and create
-a page-by-page comparison report:
-
-```powershell
-python clean_assignment_from_sources.py "jarida_extracted\cleaning_assignments_all\member_4.txt"
-```
-
-By default this writes three files beside the assignment:
-`member_4.cleaned.txt`, `member_4.source_comparison.csv`, and
-`member_4.review.csv`. The script preserves the assignment instructions and
-source headers, uses the referenced source-extracted text for each page, and
-applies only the whitespace/Unicode cleanup from `clean_text.py`. It does not
-guess legal corrections. The comparison CSV records exact and whitespace-
-folded page matches; the review CSV lists lines with likely OCR artifacts.
-Source extracts can still contain PDF/OCR errors, so verify uncertain legal
-text against the PDF itself.
-
-## Chunking cleaned legal documents
-
-Chunk a single cleaned text file into article-level JSONL records:
-
-```powershell
-python chunk_cleaned_corpus.py "jarida_extracted\cleaned_text\cleaned_corpus\member_4.cleaned.txt" --output "chunks\member_4_sample.jsonl"
-```
-
-The script preserves article numbers, source references, detected headings,
-language, and available page ranges. Structural Markdown headings are stored
-as metadata rather than included in article text, and tracks each `Source`
-block independently when an input contains multiple documents, including
-Markdown-formatted `Source` headers. Only article content is chunked;
-unattached footnotes and index material are not included.
-OCR page labels such as `SOURCE : page53_corrigee.txt` and their equals-sign
-separators are omitted from chunk text.
-Titles and unattached introductions for new legal instruments end the preceding
-article rather than being included in its text. Formal publication and
-signature lines are omitted, while operative article wording is preserved.
-Repealed-only provisions are retained as status chunks. It can split unusually
-long articles with configurable overlap. Adjust `--max-chars` and
-`--overlap-chars` if needed. Use `--exclude-repealed` to omit repeal-marker-only
-records from a specific output.
-
-## Metadata extraction deliverables
-
-Run:
-  python metadata\build_metadata_catalog.py
-
-This script creates new files only in the metadata/ folder.
-It does not modify the PDFs, extracted texts, cleaning assignments,
-cleaned corpus, or existing JSONL chunk files.
-
-Generated files:
-- documents.csv: document inventory in tabular form
-- documents.jsonl: document inventory in JSONL form
-- chunk_metadata_index.jsonl: searchable metadata index of existing chunks
-- missing_chunk_metadata.csv: chunks missing essential metadata fields
-- extraction_report.txt: counts and extraction summary
-
+## Remarques sur les données (à transmettre au Groupe 1 / 2)
+- 284 chunks (`member_2_clean.txt`) ont `law_name` = `document_title` = nom de fichier, pas le nom de la loi.
+- `page_range` est vide pour 779 chunks et vaut la plage du document entier (ex. 1-108) pour les autres : inutilisable pour citer une page.
+- Le numéro d'article n'est pas unique : il se répète d'un fichier à l'autre, et un même article peut avoir plusieurs chunks. Les attendus du test utilisent donc (source_file + article_number).
+- Certains `article_number` sont en lettres arabes (« الأولى », « الخامسة »…) ou « 16 المكرر ثلاث مرات ».
+- 11 textes sont dupliqués (30 chunks, souvent entre member_1 et member_5) : ils créent des résultats redondants dans le top-K.
+- 48 chunks font moins de 80 caractères.
+- Un test de self-retrieval (chaque vecteur interrogé contre sa propre base) retrouve le bon chunk en top-1 dans 201 cas sur 204 ; les 3 échecs viennent des doublons.
