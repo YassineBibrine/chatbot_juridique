@@ -1,6 +1,5 @@
-# Rapport de test du retrieval – Groupe 3
+# Rapport de test du retrieval 
 
-Chatbot RAG juridique (droit du travail et sécurité sociale, corpus en arabe)
 
 ## 1. Configuration testée
 
@@ -48,17 +47,7 @@ L'article attendu (Art. 75 de la loi sur la sécurité sociale) est en **rang 3*
 
 **Résultats parasites d'une autre loi.** Dans Q01 (rang 4) et Q02 (rang 5) apparaissent des articles de `member_2_clean` (travailleurs domestiques) qui traitent du même sujet pour un autre régime. Ils sont sémantiquement proches mais ne répondent pas à la question générale.
 
-## 5. Analyse
-
-- **Pertinence** : très bonne. Le bon article est dans le top-3 pour 13 questions sur 13.
-- **Confusion entre articles voisins ou de lois différentes** : c'est le défaut principal (Q03, Q13, résultats parasites de `member_2`). Le modèle comprend le thème mais pas toujours la loi ou le point précis demandé.
-- **Contexte manquant** : certains articles renvoient à d'autres (par exemple l'Art. 75 de la loi sur la sécurité sociale renvoie à l'Art. 202 du Code du travail). Le chatbot ne trouvera pas la règle complète s'il ne récupère que l'article cité.
-- **Références** : le numéro d'article et le fichier sont toujours corrects dans les résultats observés. En revanche, la référence affichée est peu lisible : `law_name` vaut `65.99_16-7-2026` (et non « مدونة الشغل »), `member_2_clean` pour la loi sur le travail domestique, et `p. 1-108` est la plage de tout le document, pas la page de l'article.
-- **Scores** : les bons résultats en rang 1 ont un score de 0,675 à 0,755. La question hors corpus (« عقوبة السرقة في القانون الجنائي ») a un meilleur score de 0,518, nettement inférieur aux bons résultats observés (≥ 0,666).
-
-## 6. Recommandations
-
-1. **K recommandé : 3** pour l'étape de génération (100 % de Hit et de Recall, peu de bruit). Garder **K = 5** si le chatbot doit répondre à des questions qui couvrent plusieurs articles, et récupérer 10 candidats seulement si un reranker est ajouté.
+nt plusieurs articles, et récupérer 10 candidats seulement si un reranker est ajouté.
 2. **Seuil de score minimal (`min_score`) : environ 0,60 à titre provisoire.** Il écarte la question hors corpus (0,518) et garde tous les bons résultats testés. Il repose sur une seule question hors corpus : il faut le confirmer avec 5 à 10 autres questions hors sujet avant de le fixer.
 3. **Filtres de métadonnées par loi** (`source_file` ou `law_name`) quand la question nomme un texte (« الضمان الاجتماعي », « الإضراب », « العمال المنزليين »). Cela corrigerait Q13 et les résultats parasites de `member_2`. Cela demande au Groupe 1 de corriger `law_name`.
 4. **Reranking** avec un cross-encoder multilingue (par exemple `BAAI/bge-reranker-v2-m3`) sur les 10 premiers résultats, pour départager les cas de scores très proches (Q03, écart de 0,017).
@@ -70,17 +59,4 @@ L'article attendu (Art. 75 de la loi sur la sécurité sociale) est en **rang 3*
    - supprimer ou fusionner les 11 textes dupliqués (30 chunks) ;
    - normaliser `article_number` (valeurs en lettres arabes comme « الأولى », ou « 16 المكرر ثلاث مرات »).
 
-## 7. Limites de ce test
 
-- Seulement **13 questions** : les pourcentages bougent de 8 points à chaque question.
-- Les questions ont été rédigées à partir du texte des articles : les scores sont probablement **optimistes** par rapport à de vraies questions d'utilisateurs, plus vagues ou en dialecte.
-- Une seule source jugée correcte par question (sauf Q10, Q11) : pour Q13, les Art. 198 et 202 du Code du travail sont en partie pertinents, donc le résultat « rang 3 » est plus sévère que la réalité.
-- Une seule question hors corpus, donc le seuil de score est provisoire.
-- Aucune question en français, ni en dialecte, ni avec des fautes.
-- Le contenu des réponses n'est pas évalué : seul le retrieval l'est (la génération par un LLM est une phase suivante).
-
-## 8. Prochaines étapes
-
-1. Ajouter 10 à 15 questions (langage courant, questions vagues, questions hors corpus) pour arriver à 25-30.
-2. Mesurer l'effet du filtre par loi et du reranker sur Q03 et Q13.
-3. Revoir les erreurs en réunion avec les Groupes 1 et 2 (problèmes de métadonnées et de doublons).
