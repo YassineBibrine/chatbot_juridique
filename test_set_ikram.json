@@ -1,0 +1,382 @@
+[
+  {
+    "id": "Q30",
+    "category": "article précis",
+    "question": "ما هي التعويضات القصيرة الأمد التي يعهد إلى الصندوق الوطني للضمان الاجتماعي بأدائها؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "1",
+        "text_contains": "التعويضات القصيرة الأمد"
+      }
+    ]
+  },
+  {
+    "id": "Q31",
+    "category": "langage courant",
+    "question": "هل يخضع سائقو النقل الطرقي المهنيون وجوبا لنظام الضمان الاجتماعي؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "2",
+        "text_contains": "بطاقة السائق المهني"
+      }
+    ]
+  },
+  {
+    "id": "Q32",
+    "category": "article précis",
+    "question": "على من لا يجري نظام الضمان الاجتماعي حسب القانون 02.24؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "3",
+        "text_contains": "القوات المسلحة الملكية"
+      }
+    ]
+  },
+  {
+    "id": "Q33",
+    "category": "article précis",
+    "question": "كيف تحتسب مدد الاشتراك في نظام خاص أو عند مشغل معفى من الانخراط في الصندوق؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "4",
+        "text_contains": "نظام خاص"
+      }
+    ]
+  },
+  {
+    "id": "Q34",
+    "category": "article précis",
+    "question": "ما هي شروط إبرام التأمين الاختياري ومدة الاشتراكات المطلوبة؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "5",
+        "text_contains": "1080 يوما"
+      }
+    ]
+  },
+  {
+    "id": "Q35",
+    "category": "article précis",
+    "question": "من كم عضوا رسميا يتألف المجلس الإداري للصندوق الوطني للضمان الاجتماعي وما هي شروط المنع من العضوية؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "7",
+        "text_contains": "أربعة وعشرين عضوا رسميا"
+      }
+    ]
+  },
+  {
+    "id": "Q36",
+    "category": "langage courant",
+    "question": "كم مرة ينعقد المجلس الإداري للصندوق الوطني للضمان الاجتماعي في السنة وكيف تتخذ قراراته؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "8",
+        "text_contains": "مرتين في السنة"
+      }
+    ]
+  },
+  {
+    "id": "Q37",
+    "category": "article précis",
+    "question": "ما هو أجل تبليغ قرارات المجلس الإداري إلى الإدارة وأجل البت الوزاري؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "10",
+        "text_contains": "خمسة عشر يوما"
+      }
+    ]
+  },
+  {
+    "id": "Q38",
+    "category": "article précis",
+    "question": "ما هي التزامات المشغل تجاه الصندوق الوطني للضمان الاجتماعي عند تشغيل الأجراء؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "15",
+        "text_contains": "رقم انخراطه"
+      }
+    ]
+  },
+  {
+    "id": "Q39",
+    "category": "plusieurs articles",
+    "question": "ما الفرق في الاختصاص بين اللجنة الجهوية واللجنة الوطنية للطعون من حيث عدد الأجراء والخصاص في كتلة الأجور؟",
+    "expected_sources": [
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "16 المكرر",
+        "text_contains": "500 أجير"
+      },
+      {
+        "source_file": "member_1_structured.txt",
+        "article_number": "16 المكرر مرتين",
+        "text_contains": "يتعدى 500 أجير"
+      }
+    ]
+  },
+  {
+    "id": "Q40",
+    "category": "article précis",
+    "question": "ما هي نسبة العجز المطلوبة لكي يتمكن المصاب من طلب استرداد جزء من الإيراد العمري نقدا؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "118",
+        "text_contains": "عشرين في المائة"
+      }
+    ]
+  },
+  {
+    "id": "Q41",
+    "category": "article précis",
+    "question": "ما هو آخر أجل لتقديم طلبات الاسترداد الجزئي أو تأسيس إيراد قابل للأيلولة؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "120",
+        "text_contains": "الشهر الموالي"
+      }
+    ]
+  },
+  {
+    "id": "Q42",
+    "category": "langage courant",
+    "question": "هل يستفيد ذوو الحقوق الأجانب لعامل أجنبي من أي تعويض إذا لم يكونوا مقيمين بالمغرب وقت وقوع الحادثة؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "122",
+        "text_contains": "غير مقيمين بالمغرب"
+      }
+    ]
+  },
+  {
+    "id": "Q43",
+    "category": "article précis",
+    "question": "كم يعادل الرأسمال الممنوح للأجراء الأجانب ذوي حوادث الشغل إذا انتهى مقامهم بالمغرب؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "123",
+        "text_contains": "ثلاث مرات"
+      }
+    ]
+  },
+  {
+    "id": "Q44",
+    "category": "article précis",
+    "question": "على أي حد أدنى لا يمكن أن تقل الأجرة المعتمدة لتقدير التعويض عن حادثة شغل لأجير قاصر دون 18 سنة؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "126",
+        "text_contains": "الحد القانوني للأجر"
+      }
+    ]
+  },
+  {
+    "id": "Q45",
+    "category": "article précis",
+    "question": "ما هو الأجل الأقصى لتقديم عروض المصاريف والتعويضات من طرف المقاولة المؤمنة بعد شهادة الشفاء أو الوفاة؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "134",
+        "text_contains": "ثلاثين يوما"
+      }
+    ]
+  },
+  {
+    "id": "Q46",
+    "category": "langage courant",
+    "question": "ما حكم عدم رد المصاب أو ذوي حقوقه على عروض التأمين داخل الأجل القانوني؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "138",
+        "text_contains": "رفض ضمني"
+      }
+    ]
+  },
+  {
+    "id": "Q47",
+    "category": "article précis",
+    "question": "ما هي مدة التقادم إذا تغيب المصاب أو ذوو حقوقه عن حضور الجلسة الأولى بعد التوصل الصحيح بالاستدعاء؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "142",
+        "text_contains": "خمسة عشرة سنة"
+      }
+    ]
+  },
+  {
+    "id": "Q48",
+    "category": "article précis",
+    "question": "هل يمكن للمقاولة المؤمنة توقيف أداء الإيراد بدون أمر قضائي إذا رفض المصاب الفحص الطبي؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "148",
+        "text_contains": "بدون أمر من المحكمة"
+      }
+    ]
+  },
+  {
+    "id": "Q49",
+    "category": "plusieurs articles",
+    "question": "ما هي مدة أجل مراجعة الإيراد وما الذي يجب على المقاولة المؤمنة أداؤه في حالة انتكاس المصاب؟",
+    "expected_sources": [
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "145",
+        "text_contains": "الخمس سنوات"
+      },
+      {
+        "source_file": "member_2_clean.txt",
+        "article_number": "149",
+        "text_contains": "انتكاس المصاب"
+      }
+    ]
+  },
+  {
+    "id": "Q50",
+    "category": "article précis",
+    "question": "متى تصير التسوية الودية بين الغير والضحية نهائية في مواجهة الهيئة المكلفة بالتدبير؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "146",
+        "text_contains": "ستين يوما"
+      }
+    ]
+  },
+  {
+    "id": "Q51",
+    "category": "article précis",
+    "question": "ما هو الأجل الأقصى لانخراط المشغلين وتسجيل مأجوريهم في التأمين الإجباري الأساسي عن المرض؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "147",
+        "text_contains": "12 شهرا"
+      }
+    ]
+  },
+  {
+    "id": "Q52",
+    "category": "langage courant",
+    "question": "هل تخضع العاملات والعمال المنزليون لأحكام مدونة الشغل أم لقانون خاص ينظم تشغيلهم؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "4",
+        "text_contains": "العاملات أو العمال المنزليين"
+      }
+    ]
+  },
+  {
+    "id": "Q53",
+    "category": "article précis",
+    "question": "ما هي شروط اعتبار الشخص أجيرا مشتغلا بمنزله في مدونة الشغل؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "8",
+        "text_contains": "أجراء مشتغلين بمنازلهم"
+      }
+    ]
+  },
+  {
+    "id": "Q54",
+    "category": "article précis",
+    "question": "ما هي العقوبة المالية المقررة على المشغل في حالة تسخير الأجراء قهرا أو جبرا؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "12",
+        "text_contains": "25.000 إلى 30.000 درهم"
+      }
+    ]
+  },
+  {
+    "id": "Q55",
+    "category": "article précis",
+    "question": "ما هي مدة فترة الاختبار بالنسبة للأطر والمستخدمين والعمال في العقود غير المحددة المدة؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "14",
+        "text_contains": "ثلاثة أشهر"
+      }
+    ]
+  },
+  {
+    "id": "Q56",
+    "category": "plusieurs articles",
+    "question": "في أي حالات يمكن إبرام عقد الشغل محدد المدة وما هي مدته القصوى في القطاعات غير الفلاحية؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "16",
+        "text_contains": "محددة المدة"
+      },
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "17",
+        "text_contains": "سنة قابلة للتجديد"
+      }
+    ]
+  },
+  {
+    "id": "Q57",
+    "category": "langage courant",
+    "question": "هل تظل عقود الشغل والالتزامات قائمة لفائدة الأجراء في حال بيع المقاولة أو تغيير وضعيتها القانونية؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "19",
+        "text_contains": "تظل قائمة بين الأجراء"
+      }
+    ]
+  },
+  {
+    "id": "Q58",
+    "category": "plusieurs articles",
+    "question": "ما هو أجل إيداع الكفالة لدى صندوق الإيداع والتدبير وكيف يتم سحبها؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "28",
+        "text_contains": "خمسة عشر يوما"
+      },
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "29",
+        "text_contains": "سحب الكفالة"
+      }
+    ]
+  },
+  {
+    "id": "Q59",
+    "category": "article précis",
+    "question": "ما هو التعويض المستحق في حالة إنهاء عقد الشغل محدد المدة قبل حلول أجله دون خطإ جسيم أو قوة قاهرة؟",
+    "expected_sources": [
+      {
+        "source_file": "member_3_cleaned_,.txt",
+        "article_number": "33",
+        "text_contains": "الأجور المستحقة"
+      }
+    ]
+  }
+]
