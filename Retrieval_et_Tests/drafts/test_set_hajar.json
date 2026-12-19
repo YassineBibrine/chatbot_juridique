@@ -518,4 +518,50 @@
     "expected_sources": [
       {
         "source_file": "membre_6.txt",
-        "article_
+        "article_number": "28",
+        "text_contains": "كوارث طبيعية"
+      },
+      {
+        "source_file": "membre_6.txt",
+        "article_number": "29",
+        "text_contains": "تهديد النظام العام"
+      }
+    ]
+  },
+  {
+    "id": "Q102",
+    "category": "article précis",
+    "question": "ما هو أجل إشعار الجهات المعنية بقرار الإضراب في المرافق العمومية؟",
+    "expected_sources": [
+      {
+        "source_file": "membre_6.txt",
+        "article_number": "32",
+        "text_contains": "سبعة (7) أيام"
+      }
+    ]
+  },
+  {
+    "id": "Q103",
+    "category": "article précis",
+    "question": "ما هي الفئات التي لا يمكنها ممارسة حق الإضراب حسب المادة 33؟",
+    "expected_sources": [
+      {
+        "source_file": "membre_6.txt",
+        "article_number": "33",
+        "text_contains": "القضاة وقضاة المحاكم المالية"
+      }
+    ]
+  },
+  {
+    "id": "Q104",
+    "category": "article précis",
+    "question": "ما الشرط الأساسي لممارسة حق الإضراب في المرافق الحيوية كالمؤسسات الصحية والمحاكم؟",
+    "expected_sources": [
+      {
+        "source_file": "membre_6.txt",
+        "article_number": "34",
+        "text_contains": "حد أدنى من الخدمة"
+      }
+    ]
+  }
+]
