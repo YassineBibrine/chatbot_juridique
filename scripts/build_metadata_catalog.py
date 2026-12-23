@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 PAGE_MARKER = re.compile(r"^===== Page (\d+) =====\s*$", re.MULTILINE)
 ARABIC = re.compile(r"[ء-ي]")
 
@@ -191,11 +192,11 @@ def main() -> None:
     parser.add_argument(
         "--root",
         type=Path,
-        default=Path(__file__).resolve().parents[1],
+        default=PROJECT_ROOT,
     )
     args = parser.parse_args()
     root = args.root.resolve()
-    output_dir = Path(__file__).resolve().parent
+    output_dir = root / "metadata"
     output_dir.mkdir(parents=True, exist_ok=True)
 
     records = inventory_documents(root)

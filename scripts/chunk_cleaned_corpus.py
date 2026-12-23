@@ -10,6 +10,8 @@ from pathlib import Path
 from typing import Iterable
 
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
 ARTICLE_LABEL = (
     r"(?:[0-9٠-٩]+(?:\s+(?:المكررة?|مكررة?)(?:\s+"
     r"(?:مرتين|ثلاث مرات|أربع مرات|أربعة مرات|خمس مرات|ست مرات))?)?"
@@ -402,7 +404,7 @@ def main() -> None:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("chunks"),
+        default=PROJECT_ROOT / "chunks",
         help="Output JSONL path (default: chunks/<input stem>.chunks.jsonl)",
     )
     parser.add_argument("--max-chars", type=int, default=2400)

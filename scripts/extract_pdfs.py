@@ -1,7 +1,7 @@
 """Extract text from the corpus PDFs, preserving page boundaries.
 
 Requires PyMuPDF: python -m pip install pymupdf
-Run from any directory with: python extract_pdfs.py
+Run from the repository root with: python scripts/extract_pdfs.py
 """
 
 import argparse
@@ -12,6 +12,7 @@ from pathlib import Path
 import fitz
 
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SOURCE_OUTPUT_DIRS = (
     ("pdfs/data", "extracted_text/data"),
     ("pdfs/official_gazette", "extracted_text/official_gazette"),
@@ -69,8 +70,8 @@ def main() -> None:
     parser.add_argument(
         "--root",
         type=Path,
-        default=Path(__file__).resolve().parent,
-        help="Project root containing the PDF folders (defaults to this script's folder).",
+        default=PROJECT_ROOT,
+        help="Project root containing the PDF folders (defaults to the project root).",
     )
     args = parser.parse_args()
     root = args.root.resolve()

@@ -1,8 +1,10 @@
 #  Retrieval et tests 
 
+Tous les scripts Python sont centralisés dans le dossier `scripts/`.
+
 ## Fichiers
-- `retriever.py` : module réutilisable (`Retriever.retrieve(question, k, filters)`), backends ChromaDB et FAISS.
-- `evaluate.py` : calcule Hit@K, Recall@K, Precision@K, MRR pour plusieurs K, le détail par question et génère le rapport `.md`.
+- `scripts/retriever.py` : module réutilisable (`Retriever.retrieve(question, k, filters)`), backends ChromaDB et FAISS.
+- `scripts/evaluate.py` : calcule Hit@K, Recall@K, Precision@K, MRR pour plusieurs K, le détail par question et génère le rapport `.md`.
 - `test_set.json` : 29 questions (26 avec sources attendues, 3 hors corpus). Une source attendue = `source_file` + `article_number`, et si besoin `text_contains` (extrait du texte) pour les numéros d'article en double.
 - `RAPPORT_RETRIEVAL.md` : rapport final (résultats, exemples, analyse, recommandations, limites).
 - `requirements.txt` : bibliothèques à installer.
@@ -16,18 +18,18 @@
     pip install -r requirements.txt
 
 ## Utilisation
-Depuis le dossier `Retrieval_et_Tests`, avec `vector_store` dans le dossier au-dessus :
+Depuis la racine du dépôt :
 
-    python evaluate.py --test-set test_set.json --ks 1 3 5 10 --out retrieval_report --db ..\vector_store\chroma_db
+    python scripts/evaluate.py --test-set Retrieval_et_Tests/test_set.json --ks 1 3 5 10 --out Retrieval_et_Tests/retrieval_report --db vector_store/chroma_db
 
-Recherche d'une seule question (sous Windows, les caractères arabes tapés dans PowerShell peuvent être abîmés : préférer `evaluate.py` ou un script Python) :
+Recherche d'une seule question (sous Windows, les caractères arabes tapés dans PowerShell peuvent être abîmés : préférer `scripts/evaluate.py` ou un script Python) :
 
-    python retriever.py "question" -k 5 --db ..\vector_store\chroma_db
+    python scripts/retriever.py "question" -k 5 --db vector_store/chroma_db
 
 En Python :
 
-    from retriever import Retriever, RetrievalConfig
-    r = Retriever(RetrievalConfig(db_path="../vector_store/chroma_db"))
+    from scripts.retriever import Retriever, RetrievalConfig
+    r = Retriever(RetrievalConfig())
     for hit in r.retrieve("ما هي مدة الشغل العادية في الأسبوع؟", k=3):
         print(hit.rank, hit.score, hit.source_ref)
 

@@ -2,7 +2,7 @@ Metadata catalogue
 ==================
 
 Run:
-  python metadata\build_metadata_catalog.py
+  python scripts\build_metadata_catalog.py
 
 The script reads the PDFs, extracted text and existing chunk JSONL files.
 It writes or refreshes the catalogue and reports in this folder only; it does

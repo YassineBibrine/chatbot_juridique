@@ -11,4 +11,4 @@ Ce module construit et sauvegarde la base vectorielle persistante **ChromaDB** �
 ## Exécution (génération de la base)
 ```bash
 pip install chromadb numpy
-python vector_store/build_chromadb.py
+python scripts/build_chromadb.py

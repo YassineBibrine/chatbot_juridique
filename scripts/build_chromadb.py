@@ -4,6 +4,9 @@ import chromadb
 import numpy as np
 
 
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
 def clean_metadata(meta: dict) -> dict:
   """Nettoie les métadonnées pour respecter les types acceptés par ChromaDB."""
   cleaned = {}
@@ -20,8 +23,8 @@ def clean_metadata(meta: dict) -> dict:
 
 
 def build_chromadb(
-    embeddings_dir: str = "embeddings",
-    persist_path: str = "vector_store/chroma_db",
+    embeddings_dir: str = os.path.join(PROJECT_ROOT, "embeddings"),
+    persist_path: str = os.path.join(PROJECT_ROOT, "vector_store", "chroma_db"),
     collection_name: str = "code_travail_bge_m3",
     batch_size: int = 500,
 ):

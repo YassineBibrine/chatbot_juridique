@@ -6,7 +6,7 @@ comparison in a CSV, and writes the source-extracted page text to a separate
 cleaned file. It does not infer, correct, or paraphrase legal wording.
 
 Example:
-    python clean_assignment_from_sources.py \
+    python scripts/clean_assignment_from_sources.py \
         "extracted_text/official_gazette/cleaning_assignments_all/member_4.txt"
 """
 
@@ -15,9 +15,13 @@ import csv
 import re
 from pathlib import Path
 
-from clean_text import clean_line, review_reasons
+try:
+    from .clean_text import clean_line, review_reasons
+except ImportError:
+    from clean_text import clean_line, review_reasons
 
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SOURCE_HEADER = re.compile(
     r"^--- Source: (.+?) \| Pages (\d+)-(\d+) ---[ \t]*$", re.MULTILINE
 )
@@ -188,7 +192,7 @@ def main() -> None:
     parser.add_argument(
         "--root",
         type=Path,
-        default=Path(__file__).resolve().parent,
+        default=PROJECT_ROOT,
         help="Project root used to resolve source headers",
     )
     args = parser.parse_args()

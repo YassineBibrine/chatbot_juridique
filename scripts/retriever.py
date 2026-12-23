@@ -9,6 +9,9 @@ from pathlib import Path
 from typing import Any, Callable, Optional, Protocol
 
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+
 # --------------------------------------------------------------------------
 # Configuration
 # --------------------------------------------------------------------------
@@ -16,9 +19,9 @@ from typing import Any, Callable, Optional, Protocol
 class RetrievalConfig:
     # --- base vectorielle (infos fournies par le Groupe 2) ---
     backend: str = "chroma"                 # "chroma" | "faiss"
-    db_path: str = "vector_store/chroma_db" # dossier Chroma ou fichier .faiss
+    db_path: str = str(PROJECT_ROOT / "vector_store" / "chroma_db") # dossier Chroma ou fichier .faiss
     collection: str = "code_travail_bge_m3" # nom de collection (Chroma)
-    faiss_chunks_path: str = "./chunks.jsonl"  # texte+métadonnées, même ordre que l'index FAISS
+    faiss_chunks_path: str = str(PROJECT_ROOT / "chunks.jsonl")  # texte+métadonnées, même ordre que l'index FAISS
 
     # --- modèle d'embedding (DOIT être identique à celui du Groupe 2) ---
     model_name: str = "BAAI/bge-m3"          # manifest.json du Groupe 2
@@ -220,14 +223,14 @@ class Retriever:
 
 
 # --------------------------------------------------------------------------
-# CLI : python retriever.py "ma question" -k 5
+# CLI : python scripts/retriever.py "ma question" -k 5
 # --------------------------------------------------------------------------
 if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("question")
     ap.add_argument("-k", type=int, default=5)
-    ap.add_argument("--db", default="vector_store/chroma_db")
+    ap.add_argument("--db", default=str(PROJECT_ROOT / "vector_store" / "chroma_db"))
     ap.add_argument("--collection", default="code_travail_bge_m3")
     ap.add_argument("--model", default="BAAI/bge-m3")
     ap.add_argument("--prefix", default="")

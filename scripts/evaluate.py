@@ -5,7 +5,13 @@ import argparse
 import json
 from pathlib import Path
 
-from retriever import Retriever, RetrievalConfig, METADATA_KEYS
+try:
+    from .retriever import Retriever, RetrievalConfig, METADATA_KEYS
+except ImportError:
+    from retriever import Retriever, RetrievalConfig, METADATA_KEYS
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
 def is_match(hit, expected: dict) -> bool:
@@ -128,10 +134,16 @@ def write_report(rows, summary, ks, cfg: RetrievalConfig, out: Path):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--test-set", default="test_set.json")
+    ap.add_argument(
+        "--test-set",
+        default=str(PROJECT_ROOT / "Retrieval_et_Tests" / "test_set.json"),
+    )
     ap.add_argument("--ks", type=int, nargs="+", default=[1, 3, 5, 10])
-    ap.add_argument("--out", default="retrieval_report")
-    ap.add_argument("--db", default="vector_store/chroma_db")
+    ap.add_argument(
+        "--out",
+        default=str(PROJECT_ROOT / "Retrieval_et_Tests" / "retrieval_report"),
+    )
+    ap.add_argument("--db", default=str(PROJECT_ROOT / "vector_store" / "chroma_db"))
     ap.add_argument("--collection", default="code_travail_bge_m3")
     ap.add_argument("--model", default="BAAI/bge-m3")
     ap.add_argument("--prefix", default="")

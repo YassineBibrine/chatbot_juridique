@@ -12,7 +12,7 @@ Chatbot RAG juridique (droit du travail et sécurité sociale, corpus en arabe)
 | Jeu de test | 26 questions avec sources attendues + 3 questions hors corpus |
 | Contenu du jeu de test | questions précises, en langage courant, à plusieurs articles (2), sur d'autres lois (travail domestique, sécurité sociale) et 1 question en français |
 | Critère de réussite | un chunk retourné correspond à (fichier source + numéro d'article) attendu ; pour les numéros d'article qui existent dans plusieurs lois d'un même fichier, on vérifie aussi un extrait du texte (`text_contains`) |
-| Code | `retriever.py`, `evaluate.py`, `test_set.json` |
+| Code | `scripts/retriever.py`, `scripts/evaluate.py`, `Retrieval_et_Tests/test_set.json` |
 
 ## 2. Résultats
 
