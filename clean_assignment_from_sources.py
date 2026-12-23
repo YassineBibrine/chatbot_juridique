@@ -7,7 +7,7 @@ cleaned file. It does not infer, correct, or paraphrase legal wording.
 
 Example:
     python clean_assignment_from_sources.py \
-        "jarida_extracted/cleaning_assignments_all/member_4.txt"
+        "extracted_text/official_gazette/cleaning_assignments_all/member_4.txt"
 """
 
 import argparse

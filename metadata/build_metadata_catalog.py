@@ -53,8 +53,8 @@ def inventory_documents(root: Path) -> list[dict]:
         "12-11-2026 الجريدة الرسمية": "الجريدة الرسمية",
     }
     folders = (
-        ("Data PDF", "extracted_text"),
-        ("update files", "jarida_extracted"),
+        ("pdfs/data", "extracted_text/data"),
+        ("pdfs/official_gazette", "extracted_text/official_gazette"),
     )
 
     for pdf_folder_name, text_folder_name in folders:
@@ -62,7 +62,7 @@ def inventory_documents(root: Path) -> list[dict]:
         text_folder = root / text_folder_name
         for pdf_path in sorted(pdf_folder.glob("*.pdf")):
             stem = pdf_path.stem
-            if pdf_folder_name == "Data PDF" and stem == "02.24_3-3-2025":
+            if pdf_folder_name == "pdfs/data" and stem == "02.24_3-3-2025":
                 text_name = "02.24_3-3-2025_clean.txt"
             else:
                 text_name = f"{stem}.txt"

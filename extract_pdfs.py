@@ -13,8 +13,8 @@ import fitz
 
 
 SOURCE_OUTPUT_DIRS = (
-    ("Data PDF", "extracted_text"),
-    ("update files", "jarida_extracted"),
+    ("pdfs/data", "extracted_text/data"),
+    ("pdfs/official_gazette", "extracted_text/official_gazette"),
 )
 CLEAN_FILENAME = "02.24_3-3-2025.pdf"
 
@@ -64,7 +64,7 @@ def extract_pdf(pdf_path: Path, output_path: Path, clean_paragraphs: bool) -> No
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Extract text from PDFs in Data PDF and update files."
+        description="Extract text from PDFs in the pdfs data folders."
     )
     parser.add_argument(
         "--root",
@@ -88,7 +88,7 @@ def main() -> None:
 
         output_dir.mkdir(parents=True, exist_ok=True)
         for pdf_path in pdf_paths:
-            if source_name == "Data PDF" and pdf_path.name == CLEAN_FILENAME:
+            if source_name == "pdfs/data" and pdf_path.name == CLEAN_FILENAME:
                 output_name_for_pdf = f"{pdf_path.stem}_clean.txt"
                 clean_paragraphs = True
             else:
