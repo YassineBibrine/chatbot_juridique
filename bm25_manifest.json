@@ -1,0 +1,19 @@
+{
+  "algorithm": "BM25Okapi",
+  "k1": 1.5,
+  "b": 0.75,
+  "expand_al_prefix": true,
+  "indexed_fields": [
+    "article_number (المادة/الفصل)",
+    "chapter",
+    "section",
+    "law_name (si arabe)",
+    "text"
+  ],
+  "total_documents": 1428,
+  "vocabulary_size": 12495,
+  "avg_doc_tokens": 94.38,
+  "source_metadata": "embeddings/chunks_metadata.jsonl",
+  "index_file": "bm25_index.pkl",
+  "created_at_utc": "2026-12-23T17:58:36.664374+00:00"
+}

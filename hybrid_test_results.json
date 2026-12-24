@@ -1,0 +1,590 @@
+{
+  "scored_questions": 101,
+  "total_questions": 104,
+  "summary": {
+    "Vectoriel (BGE-M3)": {
+      "1": {
+        "hit": 0.7821782178217822,
+        "recall": 0.7359735973597361,
+        "precision": 0.7821782178217822,
+        "mrr": 0.7821782178217822
+      },
+      "3": {
+        "hit": 0.9603960396039604,
+        "recall": 0.9455445544554455,
+        "precision": 0.3498349834983496,
+        "mrr": 0.8663366336633663
+      },
+      "5": {
+        "hit": 0.9603960396039604,
+        "recall": 0.9504950495049505,
+        "precision": 0.21188118811881151,
+        "mrr": 0.8663366336633663
+      },
+      "10": {
+        "hit": 0.9702970297029703,
+        "recall": 0.9702970297029703,
+        "precision": 0.10891089108910873,
+        "mrr": 0.8677510608203679
+      }
+    },
+    "BM25 (Lexical)": {
+      "1": {
+        "hit": 0.6633663366336634,
+        "recall": 0.6237623762376238,
+        "precision": 0.6633663366336634,
+        "mrr": 0.6633663366336634
+      },
+      "3": {
+        "hit": 0.8316831683168316,
+        "recall": 0.801980198019802,
+        "precision": 0.29042904290429006,
+        "mrr": 0.7409240924092411
+      },
+      "5": {
+        "hit": 0.8712871287128713,
+        "recall": 0.8564356435643564,
+        "precision": 0.18811881188118784,
+        "mrr": 0.750825082508251
+      },
+      "10": {
+        "hit": 0.9207920792079208,
+        "recall": 0.9108910891089109,
+        "precision": 0.09999999999999985,
+        "mrr": 0.7579443658651581
+      }
+    },
+    "Hybride RRF (k=60)": {
+      "1": {
+        "hit": 0.7128712871287128,
+        "recall": 0.6732673267326733,
+        "precision": 0.7128712871287128,
+        "mrr": 0.7128712871287128
+      },
+      "3": {
+        "hit": 0.8910891089108911,
+        "recall": 0.8712871287128713,
+        "precision": 0.31683168316831645,
+        "mrr": 0.7920792079207921
+      },
+      "5": {
+        "hit": 0.9108910891089109,
+        "recall": 0.8943894389438944,
+        "precision": 0.1980198019801977,
+        "mrr": 0.7965346534653466
+      },
+      "10": {
+        "hit": 0.9504950495049505,
+        "recall": 0.943894389438944,
+        "precision": 0.1049504950495048,
+        "mrr": 0.8022512965582274
+      }
+    },
+    "Hybride Pondéré (alpha=0.7)": {
+      "1": {
+        "hit": 0.7623762376237624,
+        "recall": 0.7227722772277227,
+        "precision": 0.7623762376237624,
+        "mrr": 0.7623762376237624
+      },
+      "3": {
+        "hit": 0.9405940594059405,
+        "recall": 0.9224422442244223,
+        "precision": 0.3399339933993396,
+        "mrr": 0.8432343234323433
+      },
+      "5": {
+        "hit": 0.9603960396039604,
+        "recall": 0.9504950495049505,
+        "precision": 0.21188118811881151,
+        "mrr": 0.8476897689768977
+      },
+      "10": {
+        "hit": 0.9900990099009901,
+        "recall": 0.9900990099009901,
+        "precision": 0.11089108910891071,
+        "mrr": 0.8519330504479019
+      }
+    },
+    "Hybride Pondéré (alpha=0.5)": {
+      "1": {
+        "hit": 0.7425742574257426,
+        "recall": 0.7029702970297029,
+        "precision": 0.7425742574257426,
+        "mrr": 0.7425742574257426
+      },
+      "3": {
+        "hit": 0.9108910891089109,
+        "recall": 0.8844884488448845,
+        "precision": 0.3234323432343231,
+        "mrr": 0.8184818481848185
+      },
+      "5": {
+        "hit": 0.9207920792079208,
+        "recall": 0.9075907590759075,
+        "precision": 0.20198019801980166,
+        "mrr": 0.820957095709571
+      },
+      "10": {
+        "hit": 0.9504950495049505,
+        "recall": 0.9504950495049505,
+        "precision": 0.10693069306930676,
+        "mrr": 0.8254361150400753
+      }
+    }
+  },
+  "timings_ms": {
+    "Vectoriel (BGE-M3)": 291.88894134802933,
+    "BM25 (Lexical)": 10.913203847079645,
+    "Hybride RRF (k=60)": 302.90214519510903,
+    "Hybride Pondéré (alpha=0.7)": 303.0698125022849,
+    "Hybride Pondéré (alpha=0.5)": 303.065872117329
+  },
+  "category_summary": {
+    "article précis (66)": {
+      "Vectoriel (BGE-M3)": {
+        "hit1": 0.7424242424242424,
+        "hit5": 0.9545454545454546,
+        "mrr5": 0.8434343434343434
+      },
+      "BM25 (Lexical)": {
+        "hit1": 0.7575757575757576,
+        "hit5": 0.9090909090909091,
+        "mrr5": 0.8207070707070707
+      },
+      "Hybride RRF (k=60)": {
+        "hit1": 0.7727272727272727,
+        "hit5": 0.9393939393939394,
+        "mrr5": 0.8414141414141415
+      },
+      "Hybride Pondéré (alpha=0.7)": {
+        "hit1": 0.7878787878787878,
+        "hit5": 0.9848484848484849,
+        "mrr5": 0.867929292929293
+      },
+      "Hybride Pondéré (alpha=0.5)": {
+        "hit1": 0.803030303030303,
+        "hit5": 0.9393939393939394,
+        "mrr5": 0.8623737373737375
+      }
+    },
+    "langage courant (20)": {
+      "Vectoriel (BGE-M3)": {
+        "hit1": 0.85,
+        "hit5": 0.95,
+        "mrr5": 0.8916666666666668
+      },
+      "BM25 (Lexical)": {
+        "hit1": 0.45,
+        "hit5": 0.8,
+        "mrr5": 0.6083333333333333
+      },
+      "Hybride RRF (k=60)": {
+        "hit1": 0.6,
+        "hit5": 0.8,
+        "mrr5": 0.6916666666666667
+      },
+      "Hybride Pondéré (alpha=0.7)": {
+        "hit1": 0.65,
+        "hit5": 0.85,
+        "mrr5": 0.7416666666666666
+      },
+      "Hybride Pondéré (alpha=0.5)": {
+        "hit1": 0.65,
+        "hit5": 0.8,
+        "mrr5": 0.7166666666666667
+      }
+    },
+    "plusieurs articles (10)": {
+      "Vectoriel (BGE-M3)": {
+        "hit1": 0.8,
+        "hit5": 1.0,
+        "mrr5": 0.9
+      },
+      "BM25 (Lexical)": {
+        "hit1": 0.7,
+        "hit5": 0.9,
+        "mrr5": 0.8
+      },
+      "Hybride RRF (k=60)": {
+        "hit1": 0.7,
+        "hit5": 1.0,
+        "mrr5": 0.825
+      },
+      "Hybride Pondéré (alpha=0.7)": {
+        "hit1": 0.7,
+        "hit5": 1.0,
+        "mrr5": 0.85
+      },
+      "Hybride Pondéré (alpha=0.5)": {
+        "hit1": 0.7,
+        "hit5": 1.0,
+        "mrr5": 0.8333333333333333
+      }
+    },
+    "autre loi (travail domestique) (2)": {
+      "Vectoriel (BGE-M3)": {
+        "hit1": 1.0,
+        "hit5": 1.0,
+        "mrr5": 1.0
+      },
+      "BM25 (Lexical)": {
+        "hit1": 0.0,
+        "hit5": 0.5,
+        "mrr5": 0.125
+      },
+      "Hybride RRF (k=60)": {
+        "hit1": 0.0,
+        "hit5": 1.0,
+        "mrr5": 0.41666666666666663
+      },
+      "Hybride Pondéré (alpha=0.7)": {
+        "hit1": 1.0,
+        "hit5": 1.0,
+        "mrr5": 1.0
+      },
+      "Hybride Pondéré (alpha=0.5)": {
+        "hit1": 0.0,
+        "hit5": 1.0,
+        "mrr5": 0.41666666666666663
+      }
+    },
+    "sécurité sociale (2)": {
+      "Vectoriel (BGE-M3)": {
+        "hit1": 1.0,
+        "hit5": 1.0,
+        "mrr5": 1.0
+      },
+      "BM25 (Lexical)": {
+        "hit1": 0.5,
+        "hit5": 1.0,
+        "mrr5": 0.625
+      },
+      "Hybride RRF (k=60)": {
+        "hit1": 1.0,
+        "hit5": 1.0,
+        "mrr5": 1.0
+      },
+      "Hybride Pondéré (alpha=0.7)": {
+        "hit1": 1.0,
+        "hit5": 1.0,
+        "mrr5": 1.0
+      },
+      "Hybride Pondéré (alpha=0.5)": {
+        "hit1": 0.5,
+        "hit5": 1.0,
+        "mrr5": 0.75
+      }
+    },
+    "question en français (1)": {
+      "Vectoriel (BGE-M3)": {
+        "hit1": 1.0,
+        "hit5": 1.0,
+        "mrr5": 1.0
+      },
+      "BM25 (Lexical)": {
+        "hit1": 0.0,
+        "hit5": 0.0,
+        "mrr5": 0.0
+      },
+      "Hybride RRF (k=60)": {
+        "hit1": 0.0,
+        "hit5": 0.0,
+        "mrr5": 0.0
+      },
+      "Hybride Pondéré (alpha=0.7)": {
+        "hit1": 1.0,
+        "hit5": 1.0,
+        "mrr5": 1.0
+      },
+      "Hybride Pondéré (alpha=0.5)": {
+        "hit1": 1.0,
+        "hit5": 1.0,
+        "mrr5": 1.0
+      }
+    }
+  },
+  "out_of_scope": [
+    {
+      "id": "Q14",
+      "question": "ما هي عقوبة السرقة في القانون الجنائي؟",
+      "top_vec_score": 0.5177161693572998,
+      "top_bm25_score": 19.82479476928711,
+      "top_vec_source": "member_1_structured.txt art.54"
+    },
+    {
+      "id": "Q28",
+      "question": "ما هي شروط الحصول على رخصة السياقة؟",
+      "top_vec_score": 0.538844108581543,
+      "top_bm25_score": 20.770151138305664,
+      "top_vec_source": "member_4.cleaned.txt art.516"
+    },
+    {
+      "id": "Q29",
+      "question": "كيف يمكن تسجيل شركة تجارية في السجل التجاري؟",
+      "top_vec_score": 0.5091255903244019,
+      "top_bm25_score": 24.57588005065918,
+      "top_vec_source": "member_4.cleaned.txt art.411"
+    }
+  ],
+  "hybrid_wins": [
+    {
+      "id": "Q13",
+      "category": "article précis",
+      "question": "كيف يحتسب التعويض عن الساعات الإضافية في نظام الضمان الاجتماعي؟",
+      "vec_rank": 3,
+      "bm25_rank": 1,
+      "hyb_rank": 2
+    },
+    {
+      "id": "Q32",
+      "category": "article précis",
+      "question": "على من لا يجري نظام الضمان الاجتماعي حسب القانون 02.24؟",
+      "vec_rank": 2,
+      "bm25_rank": 1,
+      "hyb_rank": 1
+    },
+    {
+      "id": "Q33",
+      "category": "article précis",
+      "question": "كيف تحتسب مدد الاشتراك في نظام خاص أو عند مشغل معفى من الانخراط في الصندوق؟",
+      "vec_rank": 2,
+      "bm25_rank": 1,
+      "hyb_rank": 1
+    },
+    {
+      "id": "Q36",
+      "category": "langage courant",
+      "question": "كم مرة ينعقد المجلس الإداري للصندوق الوطني للضمان الاجتماعي في السنة وكيف تتخذ قراراته؟",
+      "vec_rank": 29,
+      "bm25_rank": 3,
+      "hyb_rank": 7
+    },
+    {
+      "id": "Q38",
+      "category": "article précis",
+      "question": "ما هي التزامات المشغل تجاه الصندوق الوطني للضمان الاجتماعي عند تشغيل الأجراء؟",
+      "vec_rank": 2,
+      "bm25_rank": 2,
+      "hyb_rank": 1
+    },
+    {
+      "id": "Q41",
+      "category": "article précis",
+      "question": "ما هو آخر أجل لتقديم طلبات الاسترداد الجزئي أو تأسيس إيراد قابل للأيلولة؟",
+      "vec_rank": 22,
+      "bm25_rank": 2,
+      "hyb_rank": 4
+    },
+    {
+      "id": "Q46",
+      "category": "langage courant",
+      "question": "ما حكم عدم رد المصاب أو ذوي حقوقه على عروض التأمين داخل الأجل القانوني؟",
+      "vec_rank": 3,
+      "bm25_rank": 2,
+      "hyb_rank": 2
+    },
+    {
+      "id": "Q51",
+      "category": "article précis",
+      "question": "ما هو الأجل الأقصى لانخراط المشغلين وتسجيل مأجوريهم في التأمين الإجباري الأساسي عن المرض؟",
+      "vec_rank": 2,
+      "bm25_rank": 3,
+      "hyb_rank": 1
+    },
+    {
+      "id": "Q54",
+      "category": "article précis",
+      "question": "ما هي العقوبة المالية المقررة على المشغل في حالة تسخير الأجراء قهرا أو جبرا؟",
+      "vec_rank": 7,
+      "bm25_rank": 10,
+      "hyb_rank": 3
+    },
+    {
+      "id": "Q78",
+      "category": "langage courant",
+      "question": "هل يخضع الصندوق الوطني للضمان الاجتماعي للمراقبة المالية للدولة وما طبيعته القانونية؟",
+      "vec_rank": 2,
+      "bm25_rank": 1,
+      "hyb_rank": 1
+    },
+    {
+      "id": "Q79",
+      "category": "article précis",
+      "question": "أين ينشر النظام الداخلي للصندوق الوطني للضمان الاجتماعي وكيف يصادق عليه؟",
+      "vec_rank": 24,
+      "bm25_rank": 7,
+      "hyb_rank": 7
+    },
+    {
+      "id": "Q83",
+      "category": "article précis",
+      "question": "ما مقدار الغرامة المطبقة عن كل مأجور لم يصرح به المشغل لدى الصندوق الوطني للضمان الاجتماعي؟",
+      "vec_rank": 3,
+      "bm25_rank": 1,
+      "hyb_rank": 2
+    },
+    {
+      "id": "Q84",
+      "category": "plusieurs articles",
+      "question": "كم عدد أيام التأمين المطلوبة لراتب الشيخوخة وما نسبته للمتوفر على 3240 يوما على الأقل؟",
+      "vec_rank": 2,
+      "bm25_rank": 1,
+      "hyb_rank": 1
+    },
+    {
+      "id": "Q86",
+      "category": "article précis",
+      "question": "هل يمكن تقديم الطعن في نتائج المراقبة والتفتيش أمام المحاكم واللجان في آن واحد؟",
+      "vec_rank": 2,
+      "bm25_rank": 1,
+      "hyb_rank": 1
+    },
+    {
+      "id": "Q87",
+      "category": "article précis",
+      "question": "كيف يتم تقديم الطلبات والوثائق المنصوص عليها في الفصل 69 المكرر إلى الصندوق؟",
+      "vec_rank": 2,
+      "bm25_rank": 1,
+      "hyb_rank": 1
+    }
+  ],
+  "vector_wins": [
+    {
+      "id": "Q03",
+      "category": "article précis",
+      "question": "كم عدد مندوبي الأجراء حسب عدد الأجراء في المقاولة؟",
+      "vec_rank": 2,
+      "bm25_rank": 7,
+      "hyb_rank": 3
+    },
+    {
+      "id": "Q06",
+      "category": "langage courant",
+      "question": "هل يمكن تشغيل القاصرين دون 18 سنة في أعمال خطيرة؟",
+      "vec_rank": 1,
+      "bm25_rank": 165,
+      "hyb_rank": 15
+    },
+    {
+      "id": "Q10",
+      "category": "plusieurs articles",
+      "question": "كيف يحتسب التعويض عن الفصل وما هو الأجر المعتمد في تقديره؟",
+      "vec_rank": 1,
+      "bm25_rank": 17,
+      "hyb_rank": 4
+    },
+    {
+      "id": "Q16",
+      "category": "langage courant",
+      "question": "هل يمكن للمشغل أن يفصلني لأنني منخرط في نقابة؟",
+      "vec_rank": 1,
+      "bm25_rank": 1230,
+      "hyb_rank": 28
+    },
+    {
+      "id": "Q23",
+      "category": "autre loi (travail domestique)",
+      "question": "كم يوما من العطلة السنوية المؤدى عنها تستفيد منها العاملة المنزلية؟",
+      "vec_rank": 1,
+      "bm25_rank": 6,
+      "hyb_rank": 2
+    },
+    {
+      "id": "Q24",
+      "category": "autre loi (travail domestique)",
+      "question": "ما هي مدة الراحة الأسبوعية للعاملة المنزلية؟",
+      "vec_rank": 1,
+      "bm25_rank": 4,
+      "hyb_rank": 3
+    },
+    {
+      "id": "Q27",
+      "category": "question en français",
+      "question": "Quelle est la durée légale du travail par semaine dans les activités non agricoles ?",
+      "vec_rank": 1,
+      "bm25_rank": 1237,
+      "hyb_rank": 6
+    },
+    {
+      "id": "Q40",
+      "category": "article précis",
+      "question": "ما هي نسبة العجز المطلوبة لكي يتمكن المصاب من طلب استرداد جزء من الإيراد العمري نقدا؟",
+      "vec_rank": 1,
+      "bm25_rank": 2,
+      "hyb_rank": 2
+    },
+    {
+      "id": "Q44",
+      "category": "article précis",
+      "question": "على أي حد أدنى لا يمكن أن تقل الأجرة المعتمدة لتقدير التعويض عن حادثة شغل لأجير قاصر دون 18 سنة؟",
+      "vec_rank": 2,
+      "bm25_rank": 3,
+      "hyb_rank": 3
+    },
+    {
+      "id": "Q52",
+      "category": "langage courant",
+      "question": "هل تخضع العاملات والعمال المنزليون لأحكام مدونة الشغل أم لقانون خاص ينظم تشغيلهم؟",
+      "vec_rank": 1,
+      "bm25_rank": 71,
+      "hyb_rank": 14
+    },
+    {
+      "id": "Q53",
+      "category": "article précis",
+      "question": "ما هي شروط اعتبار الشخص أجيرا مشتغلا بمنزله في مدونة الشغل؟",
+      "vec_rank": 1,
+      "bm25_rank": 446,
+      "hyb_rank": 16
+    },
+    {
+      "id": "Q57",
+      "category": "langage courant",
+      "question": "هل تظل عقود الشغل والالتزامات قائمة لفائدة الأجراء في حال بيع المقاولة أو تغيير وضعيتها القانونية؟",
+      "vec_rank": 1,
+      "bm25_rank": 2,
+      "hyb_rank": 2
+    },
+    {
+      "id": "Q73",
+      "category": "article précis",
+      "question": "ما هي مدة ممارسة المهنة المطلوبة للاحتفاظ بالعضوية النقابية بعد الانقطاع عنها؟",
+      "vec_rank": 1,
+      "bm25_rank": 175,
+      "hyb_rank": 7
+    },
+    {
+      "id": "Q80",
+      "category": "article précis",
+      "question": "ما هي الصلاحيات المخولة للمدير العام للصندوق الوطني للضمان الاجتماعي بخصوص الديون والزيادات؟",
+      "vec_rank": 2,
+      "bm25_rank": 4,
+      "hyb_rank": 3
+    },
+    {
+      "id": "Q88",
+      "category": "langage courant",
+      "question": "ما هي الموارد المدرجة في باب الموارد لميزانية نظام الضمان الاجتماعي؟",
+      "vec_rank": 1,
+      "bm25_rank": 3,
+      "hyb_rank": 2
+    },
+    {
+      "id": "Q90",
+      "category": "article précis",
+      "question": "كيف يعرّف القانون التنظيمي رقم 97.15 الإضراب؟",
+      "vec_rank": 1,
+      "bm25_rank": 33,
+      "hyb_rank": 11
+    },
+    {
+      "id": "Q93",
+      "category": "langage courant",
+      "question": "هل يمكن للمشغل تشغيل عمال جدد لتعويض المضربين أثناء فترة الإضراب؟",
+      "vec_rank": 1,
+      "bm25_rank": 6,
+      "hyb_rank": 3
+    }
+  ]
+}
