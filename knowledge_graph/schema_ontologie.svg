@@ -1,0 +1,85 @@
+<svg viewBox="0 0 920 380" width="920" height="380" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="920" height="380" fill="#f8fafc" rx="12" />
+  <text x="24" y="30" font-size="17" font-weight="700" fill="#0f172a">Modélisation du Knowledge Graph Juridique — Schéma de l'Ontologie</text>
+  <text x="24" y="49" font-size="12" fill="#475569">8 types d'entités · 10 relations orientées · Connexion directe aux chunks (RAG Hybride)</text>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+  </defs>
+
+  <!-- Relations structurelles -->
+  <line x1="102" y1="122" x2="102" y2="178" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <text x="110" y="154" font-size="10.5" fill="#1e40af" font-family="Consolas, monospace">CONTIENT_DIVISION</text>
+
+  <path d="M 28 194 C 2 182, 2 224, 28 214" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr-blue)" />
+  <text x="12" y="248" font-size="10" fill="#1e40af" font-family="Consolas, monospace">SOUS_DIVISION</text>
+
+  <line x1="184" y1="98" x2="276" y2="168" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <text x="192" y="120" font-size="10.5" fill="#1e40af" font-family="Consolas, monospace" transform="rotate(32 192 120)">CONTIENT_ARTICLE</text>
+
+  <line x1="184" y1="204" x2="276" y2="204" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <text x="188" y="196" font-size="10" fill="#1e40af" font-family="Consolas, monospace">CONTIENT_ARTICLE</text>
+
+  <!-- Auto-relations Article -->
+  <path d="M 326 156 C 326 104, 412 104, 412 156" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <text x="369" y="109" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8" font-family="Consolas, monospace">RENVOIE_A</text>
+
+  <path d="M 326 226 C 326 266, 412 266, 412 226" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arr-blue)" />
+  <text x="369" y="272" text-anchor="middle" font-size="10" fill="#1d4ed8" font-family="Consolas, monospace">MODIFIE_OU_COMPLETE</text>
+
+  <!-- Relations sémantiques -->
+  <line x1="454" y1="170" x2="646" y2="86" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)" />
+  <text x="546" y="114" text-anchor="middle" font-size="10.5" fill="#334155" font-family="Consolas, monospace">APPLIQUE_A (role)</text>
+
+  <line x1="454" y1="184" x2="646" y2="148" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)" />
+  <text x="554" y="158" text-anchor="middle" font-size="10.5" fill="#334155" font-family="Consolas, monospace">IMPOSE_CONDITION</text>
+
+  <line x1="454" y1="198" x2="646" y2="210" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)" />
+  <text x="552" y="198" text-anchor="middle" font-size="10.5" fill="#334155" font-family="Consolas, monospace">PREVOIT_SANCTION</text>
+
+  <line x1="454" y1="214" x2="646" y2="274" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)" />
+  <text x="548" y="258" text-anchor="middle" font-size="10.5" fill="#334155" font-family="Consolas, monospace">REGIT</text>
+
+  <line x1="454" y1="328" x2="646" y2="286" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)" />
+  <text x="560" y="324" text-anchor="middle" font-size="10.5" fill="#334155" font-family="Consolas, monospace">GERE_OU_CONTROLE</text>
+
+  <!-- Nœuds structure -->
+  <rect x="24" y="72" width="160" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="104" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">TexteJuridique</text>
+  <text x="104" y="110" text-anchor="middle" font-size="10.5" fill="#475569">Loi / Dahir / Décret</text>
+
+  <rect x="24" y="180" width="160" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="104" y="202" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">Division</text>
+  <text x="104" y="218" text-anchor="middle" font-size="10.5" fill="#475569">الجزء / القسم / الباب</text>
+
+  <rect x="280" y="156" width="174" height="70" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5" />
+  <text x="367" y="182" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">Article (المادة/الفصل)</text>
+  <text x="367" y="199" text-anchor="middle" font-size="10.5" fill="#334155">clé : (id_texte, numero)</text>
+  <text x="367" y="214" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d4ed8">+ chunk_ids (RAG)</text>
+
+  <!-- Nœuds sémantiques -->
+  <rect x="650" y="62" width="242" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2" />
+  <text x="771" y="83" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">Acteur</text>
+  <text x="771" y="99" text-anchor="middle" font-size="10.5" fill="#475569">الأجير، المشغل، النقابة، العاملة المنزلية</text>
+
+  <rect x="650" y="124" width="242" height="46" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
+  <text x="771" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">ConditionOuDelai</text>
+  <text x="771" y="161" text-anchor="middle" font-size="10.5" fill="#475569">60 سنة، 1320 يوما، 24h / 72h، 3/4</text>
+
+  <rect x="650" y="186" width="242" height="46" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2" />
+  <text x="771" y="207" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">Sanction</text>
+  <text x="771" y="223" text-anchor="middle" font-size="10.5" fill="#475569">غرامة، مضاعفة في حالة العود، إغلاق</text>
+
+  <rect x="650" y="252" width="242" height="46" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" />
+  <text x="771" y="273" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">ConceptOuRegime</text>
+  <text x="771" y="289" text-anchor="middle" font-size="10.5" fill="#475569">راتب الشيخوخة، AMO، الإضراب، الفصل</text>
+
+  <rect x="280" y="304" width="174" height="48" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2" />
+  <text x="367" y="326" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">Institution</text>
+  <text x="367" y="342" text-anchor="middle" font-size="10.5" fill="#475569">CNSS، ANAM، المحكمة</text>
+</svg>

@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0.0",
+  "domain": "Droit social et du travail marocain (GraphRAG)",
+  "entity_types": {
+    "TexteJuridique": {
+      "category": "structure",
+      "primary_key": "id_texte",
+      "properties": {
+        "id_texte": { "type": "string", "required": true },
+        "numero": { "type": "string", "required": false },
+        "type_texte": {
+          "type": "enum",
+          "values": ["ظهير شريف", "قانون", "قانون تنظيمي", "مرسوم", "قرار"],
+          "required": true
+        },
+        "titre_ar": { "type": "string", "required": true },
+        "titre_fr": { "type": "string", "required": false },
+        "date_version": { "type": "string", "required": false },
+        "source_file": { "type": "string", "required": true }
+      }
+    },
+    "Division": {
+      "category": "structure",
+      "primary_key": "id_division",
+      "properties": {
+        "id_division": { "type": "string", "required": true },
+        "titre_ar": { "type": "string", "required": true },
+        "niveau": {
+          "type": "enum",
+          "values": ["جزء", "قسم", "باب", "فرع"],
+          "required": true
+        }
+      }
+    },
+    "Article": {
+      "category": "structure",
+      "primary_key": "id_article",
+      "properties": {
+        "id_article": { "type": "string", "required": true, "format": "{id_texte}_{numero}" },
+        "numero": { "type": "string", "required": true },
+        "type_designation": {
+          "type": "enum",
+          "values": ["المادة", "الفصل"],
+          "required": true
+        },
+        "texte_integral": { "type": "string", "required": true },
+        "chunk_ids": { "type": "array[string]", "required": true },
+        "stub": { "type": "boolean", "required": false, "default": false }
+      }
+    },
+    "Acteur": {
+      "category": "semantic",
+      "primary_key": "id_acteur",
+      "properties": {
+        "id_acteur": { "type": "string", "required": true },
+        "nom_ar": { "type": "string", "required": true },
+        "nom_fr": { "type": "string", "required": false },
+        "categorie": {
+          "type": "enum",
+          "values": [
+            "travailleur",
+            "employeur",
+            "representant_syndical",
+            "organisme",
+            "autorite_judiciaire",
+            "ayant_droit"
+          ],
+          "required": true
+        }
+      }
+    },
+    "Institution": {
+      "category": "semantic",
+      "primary_key": "id_institution",
+      "properties": {
+        "id_institution": { "type": "string", "required": true },
+        "nom_ar": { "type": "string", "required": true },
+        "sigle": { "type": "string", "required": false },
+        "role": { "type": "string", "required": false }
+      }
+    },
+    "ConceptOuRegime": {
+      "category": "semantic",
+      "primary_key": "id_concept",
+      "properties": {
+        "id_concept": { "type": "string", "required": true },
+        "nom_ar": { "type": "string", "required": true },
+        "nom_fr": { "type": "string", "required": false },
+        "domaine": {
+          "type": "enum",
+          "values": [
+            "code_travail",
+            "securite_sociale",
+            "amo",
+            "accidents_travail",
+            "travail_domestique",
+            "greve",
+            "organisation_judiciaire"
+          ],
+          "required": true
+        }
+      }
+    },
+    "ConditionOuDelai": {
+      "category": "semantic",
+      "primary_key": "id_condition",
+      "properties": {
+        "id_condition": { "type": "string", "required": true },
+        "libelle_ar": { "type": "string", "required": true },
+        "valeur": { "type": "string|number", "required": false },
+        "unite": {
+          "type": "enum",
+          "values": ["heures", "jours", "mois", "ans", "pourcentage", "effectif", "quorum", "autre"],
+          "required": true
+        },
+        "type_contrainte": {
+          "type": "enum",
+          "values": [
+            "delai_paiement",
+            "delai_recours",
+            "delai_preavis",
+            "age",
+            "duree_cotisation",
+            "duree_travail",
+            "seuil_effectif",
+            "quorum"
+          ],
+          "required": true
+        }
+      }
+    },
+    "Sanction": {
+      "category": "semantic",
+      "primary_key": "id_sanction",
+      "properties": {
+        "id_sanction": { "type": "string", "required": true },
+        "type_sanction": {
+          "type": "enum",
+          "values": ["amende", "majoration", "suspension", "interdiction", "mesure_conservatoire"],
+          "required": true
+        },
+        "montant_min": { "type": "number", "required": false },
+        "montant_max": { "type": "number", "required": false },
+        "devise": { "type": "string", "required": false, "default": "MAD" },
+        "recidive_doublement": { "type": "boolean", "required": false },
+        "description_ar": { "type": "string", "required": true }
+      }
+    }
+  },
+  "relationship_types": [
+    {
+      "name": "CONTIENT_DIVISION",
+      "source": "TexteJuridique",
+      "target": "Division",
+      "properties": ["ordre"]
+    },
+    {
+      "name": "SOUS_DIVISION",
+      "source": "Division",
+      "target": "Division",
+      "properties": ["ordre"]
+    },
+    {
+      "name": "CONTIENT_ARTICLE",
+      "source": ["TexteJuridique", "Division"],
+      "target": "Article",
+      "properties": ["ordre"]
+    },
+    {
+      "name": "RENVOIE_A",
+      "source": "Article",
+      "target": "Article",
+      "properties": ["motif"]
+    },
+    {
+      "name": "MODIFIE_OU_COMPLETE",
+      "source": "Article",
+      "target": "Article",
+      "properties": ["type_action"]
+    },
+    {
+      "name": "APPLIQUE_A",
+      "source": "Article",
+      "target": "Acteur",
+      "properties": ["role"]
+    },
+    {
+      "name": "REGIT",
+      "source": "Article",
+      "target": "ConceptOuRegime",
+      "properties": ["portee"]
+    },
+    {
+      "name": "IMPOSE_CONDITION",
+      "source": "Article",
+      "target": "ConditionOuDelai",
+      "properties": ["declencheur"]
+    },
+    {
+      "name": "PREVOIT_SANCTION",
+      "source": "Article",
+      "target": "Sanction",
+      "properties": ["infraction"]
+    },
+    {
+      "name": "GERE_OU_CONTROLE",
+      "source": "Institution",
+      "target": "ConceptOuRegime",
+      "properties": ["mission"]
+    }
+  ],
+  "domain_rules": [
+    "Un Article est identifié de manière unique par (id_texte, numero) pour éviter toute collision entre lois partageant le même numéro d'article.",
+    "Chaque Article conserve ses chunk_ids afin de garantir le lien bidirectionnel entre le Knowledge Graph et la base vectorielle/BM25.",
+    "Chaque relation IMPOSE_CONDITION et PREVOIT_SANCTION doit préciser son déclencheur ou infraction afin de ne pas mélanger plusieurs cas dans un même article.",
+    "Les exclusions légales explicites doivent utiliser APPLIQUE_A avec role='exclu'."
+  ]
+}

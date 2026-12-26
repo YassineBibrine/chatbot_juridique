@@ -1,0 +1,76 @@
+<svg viewBox="0 0 920 380" width="920" height="380" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="920" height="380" fill="#f8fafc" rx="12" />
+  <text x="24" y="30" font-size="17" font-weight="700" fill="#0f172a">Exemple Concret Instancié — الفصل 53 (القانون 02.24) et المادة 526 (القانون 65.99)</text>
+  <text x="24" y="49" font-size="12" fill="#475569">Illustration d'un renvoi inter-lois et de l'association stricte Acteur / Conditions / Régime</text>
+
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <marker id="arr2-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+  </defs>
+
+  <!-- Flèches -->
+  <line x1="106" y1="126" x2="106" y2="180" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr2-blue)" />
+  <text x="114" y="156" font-size="10.5" fill="#1e40af" font-family="Consolas, monospace">CONTIENT_DIVISION</text>
+
+  <line x1="194" y1="210" x2="276" y2="210" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arr2-blue)" />
+  <text x="197" y="201" font-size="10" fill="#1e40af" font-family="Consolas, monospace">CONTIENT_ARTICLE</text>
+
+  <line x1="368" y1="178" x2="368" y2="122" stroke="#2563eb" stroke-width="2" marker-end="url(#arr2-blue)" />
+  <text x="376" y="153" font-size="10.5" font-weight="700" fill="#1d4ed8" font-family="Consolas, monospace">RENVOIE_A</text>
+
+  <line x1="458" y1="192" x2="642" y2="88" stroke="#475569" stroke-width="1.6" marker-end="url(#arr2)" />
+  <text x="545" y="126" text-anchor="middle" font-size="10" fill="#334155" font-family="Consolas, monospace">APPLIQUE_A (beneficiaire)</text>
+
+  <line x1="458" y1="204" x2="642" y2="152" stroke="#475569" stroke-width="1.6" marker-end="url(#arr2)" />
+  <text x="550" y="170" text-anchor="middle" font-size="10" fill="#334155" font-family="Consolas, monospace">IMPOSE_CONDITION (السن)</text>
+
+  <line x1="458" y1="216" x2="642" y2="216" stroke="#475569" stroke-width="1.6" marker-end="url(#arr2)" />
+  <text x="550" y="209" text-anchor="middle" font-size="10" fill="#334155" font-family="Consolas, monospace">IMPOSE_CONDITION (المدة)</text>
+
+  <line x1="458" y1="228" x2="642" y2="282" stroke="#475569" stroke-width="1.6" marker-end="url(#arr2)" />
+  <text x="550" y="268" text-anchor="middle" font-size="10" fill="#334155" font-family="Consolas, monospace">REGIT</text>
+
+  <line x1="458" y1="326" x2="642" y2="294" stroke="#475569" stroke-width="1.6" marker-end="url(#arr2)" />
+  <text x="556" y="326" text-anchor="middle" font-size="10" fill="#334155" font-family="Consolas, monospace">GERE_OU_CONTROLE</text>
+
+  <!-- Nœuds -->
+  <rect x="20" y="74" width="172" height="52" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="106" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">القانون رقم 02.24</text>
+  <text x="106" y="113" text-anchor="middle" font-size="10.5" fill="#475569">الضمان الاجتماعي</text>
+
+  <rect x="20" y="184" width="172" height="52" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="106" y="206" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">الباب السادس</text>
+  <text x="106" y="223" text-anchor="middle" font-size="10.5" fill="#475569">راتب الشيخوخة</text>
+
+  <rect x="280" y="70" width="178" height="48" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+  <text x="369" y="91" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">المادة 526 (قانون 65.99)</text>
+  <text x="369" y="107" text-anchor="middle" font-size="10.5" fill="#475569">مدونة الشغل</text>
+
+  <rect x="280" y="180" width="178" height="62" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5" />
+  <text x="369" y="206" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">الفصل 53 (loi_02_24_53)</text>
+  <text x="369" y="226" text-anchor="middle" font-size="10.5" fill="#1d4ed8">chunk: member_1_...f0d4c9</text>
+
+  <rect x="280" y="302" width="178" height="48" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2" />
+  <text x="369" y="323" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065f46">CNSS</text>
+  <text x="369" y="339" text-anchor="middle" font-size="10" fill="#475569">الصندوق الوطني للضمان الاجتماعي</text>
+
+  <rect x="646" y="64" width="248" height="46" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2" />
+  <text x="770" y="85" text-anchor="middle" font-size="12.5" font-weight="700" fill="#065f46">المؤمن له / عمال المناجم</text>
+  <text x="770" y="101" text-anchor="middle" font-size="10.5" fill="#475569">Acteur (beneficiaire)</text>
+
+  <rect x="646" y="128" width="248" height="46" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
+  <text x="770" y="149" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400e">60 سنة (55 لعمال المناجم)</text>
+  <text x="770" y="165" text-anchor="middle" font-size="10.5" fill="#475569">ConditionOuDelai (age)</text>
+
+  <rect x="646" y="192" width="248" height="46" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2" />
+  <text x="770" y="213" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400e">1320 يوما من التأمين</text>
+  <text x="770" y="229" text-anchor="middle" font-size="10.5" fill="#475569">ConditionOuDelai (cotisation)</text>
+
+  <rect x="646" y="258" width="248" height="46" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2" />
+  <text x="770" y="279" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5b21b6">راتب الشيخوخة</text>
+  <text x="770" y="295" text-anchor="middle" font-size="10.5" fill="#475569">ConceptOuRegime (securite_sociale)</text>
+</svg>
