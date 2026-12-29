@@ -1,9 +1,4 @@
-#!/usr/bin/env python3
-"""Etapes 4 à 6 (regroupement, entités, relations).  Usage:
-  python pipeline_relations.py entities_reprise.jsonl m*_*chunks.jsonl member_4_sample.jsonl --model NOM_MODELE_OLLAMA
-Passer les six fichiers de chunks (chunk_id, text, metadata, chunk_index, part_index).
-Prérequis : pip install pydantic requests ; Ollama lancé en local.
-"""
+
 import argparse, collections, json, os, re, unicodedata
 from typing import Literal
 import requests
