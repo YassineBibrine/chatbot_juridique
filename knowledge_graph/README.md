@@ -2,7 +2,7 @@
 
 ## Fichiers
 - `articles.jsonl` : étape 4, articles reconstitués.
-- `entites_reprise.jsonl`, étape 5 (à valider).
+- `entites_reprise.jsonl`, étape 5 
 - `relations.jsonl` : étape 6, 
 - `pipeline_relations.py` : extraction avec Ollama ; écrit dans `sortie_ollama/`.
 
