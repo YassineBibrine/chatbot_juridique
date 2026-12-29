@@ -1,9 +1,9 @@
-# Graphe de connaissances juridique (étapes 4 à 6)
+# Graphe de connaissances juridique 
 
 ## Fichiers
 - `articles.jsonl` : étape 4, articles reconstitués.
-- `entites_completes.jsonl`, `entities_completees_format_origine.jsonl` : étape 5 (à valider).
-- `relations.jsonl` : étape 6, première version partielle (à valider).
+- `entites_reprise.jsonl`, étape 5 (à valider).
+- `relations.jsonl` : étape 6, 
 - `pipeline_relations.py` : extraction avec Ollama ; écrit dans `sortie_ollama/`.
 
 Les fichiers livrés ont été produits par des règles et une lecture partielle, pas par ce script.
