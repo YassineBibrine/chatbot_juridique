@@ -120,9 +120,22 @@ def main() -> int:
         default=int(os.environ.get("RETRIEVAL_TOP_K", "5")),
         help="Number of retrieved passages to include (default: 5)",
     )
+    parser.add_argument(
+        "--include-kg",
+        action="store_true",
+        help="Add passages from articles linked in the local Neo4j knowledge graph",
+    )
+    parser.add_argument(
+        "--kg-max-articles",
+        type=int,
+        default=5,
+        help="Maximum number of linked articles to add when --include-kg is used",
+    )
     args = parser.parse_args()
     if args.top_k < 1:
         parser.error("--top-k must be at least 1")
+    if args.kg_max_articles < 1:
+        parser.error("--kg-max-articles must be at least 1")
 
     try:
         from .retriever import Retriever, RetrievalConfig
@@ -142,6 +155,21 @@ def main() -> int:
     if not hits:
         print("No supporting passages were retrieved; no LLM request was made.")
         return 0
+    if args.include_kg:
+        try:
+            from .graph_retriever import Neo4jReferenceExpander
+        except ImportError:
+            from graph_retriever import Neo4jReferenceExpander
+
+        with Neo4jReferenceExpander(
+            retriever,
+            uri=os.environ.get("NEO4J_URI", "bolt://127.0.0.1:7687"),
+            user=os.environ.get("NEO4J_USER", "neo4j"),
+            password=os.environ.get("NEO4J_PASSWORD", ""),
+            database=os.environ.get("NEO4J_DATABASE", "neo4j"),
+            max_articles=args.kg_max_articles,
+        ) as graph:
+            hits = graph.augment(args.question, hits)
 
     base_url = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")
     model = os.environ.get("OLLAMA_MODEL", "qwen3.5:4b")
@@ -162,7 +190,8 @@ def main() -> int:
     print(answer)
     print("\nSources retrouvées\n")
     for hit in hits:
-        print(f"[{hit.rank}] {hit.source_ref} (score: {hit.score:.3f})")
+        source = "KG" if hit.metadata.get("retrieval_source") == "knowledge_graph" else "vectoriel"
+        print(f"[{hit.rank}] {hit.source_ref} ({source}, score: {hit.score:.3f})")
     return 0
 
 

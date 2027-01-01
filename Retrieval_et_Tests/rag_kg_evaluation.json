@@ -1,0 +1,2756 @@
+{
+  "test_set": "C:\\Users\\lenovo\\chatbot_juridique\\test_data\\test_set_v2.json",
+  "top_k": 5,
+  "kg_max_articles": 5,
+  "scored_questions": 101,
+  "total_questions": 104,
+  "results": [
+    {
+      "id": "Q01",
+      "question": "ما هو مبلغ التعويض عن الفصل عن كل سنة من الأقدمية؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "53"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 351",
+        "member_3_cleaned_,.txt Art. 361",
+        "member_3_cleaned_,.txt Art. 78"
+      ]
+    },
+    {
+      "id": "Q02",
+      "question": "ما هي مدة الشغل العادية في الأسبوع في النشاطات غير الفلاحية؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "184"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 11,
+      "graph_articles": [
+        "member_2_clean.txt Art. 25",
+        "member_3_cleaned_,.txt Art. 203",
+        "member_3_cleaned_,.txt Art. 362"
+      ]
+    },
+    {
+      "id": "Q03",
+      "question": "كم عدد مندوبي الأجراء حسب عدد الأجراء في المقاولة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "433"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 67"
+      ]
+    },
+    {
+      "id": "Q04",
+      "question": "كم مرة في الشهر يجب أداء الأجر للعمال؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "363"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_2_clean.txt Art. 25"
+      ]
+    },
+    {
+      "id": "Q05",
+      "question": "ما هي مدة عطلة تربية المولود بعد إجازة الأمومة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "156"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_2_clean.txt Art. 25",
+        "member_3_cleaned_,.txt Art. 157",
+        "member_3_cleaned_,.txt Art. 165",
+        "member_3_cleaned_,.txt Art. 278",
+        "member_3_cleaned_,.txt Art. 54"
+      ]
+    },
+    {
+      "id": "Q06",
+      "question": "هل يمكن تشغيل القاصرين دون 18 سنة في أعمال خطيرة؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "181"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 9,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 148",
+        "member_3_cleaned_,.txt Art. 150",
+        "member_3_cleaned_,.txt Art. 151",
+        "member_3_cleaned_,.txt Art. 183"
+      ]
+    },
+    {
+      "id": "Q07",
+      "question": "هل يدفع لي الأجر إذا تغيبت عن العمل بسبب المرض؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "273"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_1_structured.txt Art. 78"
+      ]
+    },
+    {
+      "id": "Q08",
+      "question": "ماذا يحدث للمشغل الذي يعوض المضربين بأجراء آخرين؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "37"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 9,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 223",
+        "member_3_cleaned_,.txt Art. 225",
+        "member_3_cleaned_,.txt Art. 230",
+        "membre_6.txt Art. 34"
+      ]
+    },
+    {
+      "id": "Q09",
+      "question": "ما المقصود بعرقلة حرية العمل أثناء الإضراب؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "13"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "membre_6.txt Art. 36"
+      ]
+    },
+    {
+      "id": "Q10",
+      "question": "كيف يحتسب التعويض عن الفصل وما هو الأجر المعتمد في تقديره؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "53"
+        },
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "55"
+        },
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "57"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 70",
+        "member_3_cleaned_,.txt Art. 78",
+        "member_4.cleaned.txt Art. 532"
+      ]
+    },
+    {
+      "id": "Q11",
+      "question": "في أي حالات يمكن إبرام عقد الشغل محدد المدة؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "16"
+        },
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "17"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_1_structured.txt Art. الأولى",
+        "member_3_cleaned_,.txt Art. 239",
+        "member_3_cleaned_,.txt Art. 352"
+      ]
+    },
+    {
+      "id": "Q12",
+      "question": "ما هي التزامات المشغل الذي يعتزم فصل الأجراء لأسباب اقتصادية تجاه مندوبي الأجراء؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "66"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 68",
+        "member_4.cleaned.txt Art. 462"
+      ]
+    },
+    {
+      "id": "Q13",
+      "question": "كيف يحتسب التعويض عن الساعات الإضافية في نظام الضمان الاجتماعي؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "75",
+          "text_contains": "المادة 202"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_1_structured.txt Art. 73",
+        "member_3_cleaned_,.txt Art. 203"
+      ]
+    },
+    {
+      "id": "Q15",
+      "question": "ما هي الأخطاء الجسيمة التي يمكن أن تؤدي إلى فصل الأجير؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "39"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 35",
+        "member_3_cleaned_,.txt Art. 62",
+        "member_3_cleaned_,.txt Art. 63",
+        "member_3_cleaned_,.txt Art. 70",
+        "member_4.cleaned.txt Art. 532"
+      ]
+    },
+    {
+      "id": "Q16",
+      "question": "هل يمكن للمشغل أن يفصلني لأنني منخرط في نقابة؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "36"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_4.cleaned.txt Art. 398",
+        "member_4.cleaned.txt Art. 414",
+        "member_4.cleaned.txt Art. 416"
+      ]
+    },
+    {
+      "id": "Q17",
+      "question": "متى يعتبر الأجير مستقيلا إذا غاب بسبب المرض لمدة طويلة؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "272"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_1_structured.txt Art. 78",
+        "member_3_cleaned_,.txt Art. 276",
+        "member_3_cleaned_,.txt Art. 278"
+      ]
+    },
+    {
+      "id": "Q18",
+      "question": "كم ساعة راحة يجب أن تتاح للنساء بين يومين من الشغل الليلي؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "174"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_2_clean.txt Art. 25",
+        "member_3_cleaned_,.txt Art. 172",
+        "member_3_cleaned_,.txt Art. 173",
+        "member_3_cleaned_,.txt Art. 177",
+        "member_3_cleaned_,.txt Art. 203"
+      ]
+    },
+    {
+      "id": "Q19",
+      "question": "ما هي مدة تقادم الحقوق الناتجة عن عقد الشغل؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "395"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_2_clean.txt Art. 25",
+        "member_3_cleaned_,.txt Art. 78"
+      ]
+    },
+    {
+      "id": "Q20",
+      "question": "هل أحتاج إلى عدد معين من الأجراء لتأسيس نقابة مهنية؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "398"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 67",
+        "member_4.cleaned.txt Art. 414",
+        "member_4.cleaned.txt Art. 416"
+      ]
+    },
+    {
+      "id": "Q21",
+      "question": "ما المقصود بمقاولة التشغيل المؤقت؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "495"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_4.cleaned.txt Art. 477",
+        "member_4.cleaned.txt Art. 499",
+        "member_4.cleaned.txt Art. 500"
+      ]
+    },
+    {
+      "id": "Q22",
+      "question": "هل يحق للمشغل إغلاق المقاولة بسبب إضراب الأجراء؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "25"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "membre_6.txt Art. 34",
+        "membre_6.txt Art. 37",
+        "membre_6.txt Art. 38"
+      ]
+    },
+    {
+      "id": "Q23",
+      "question": "كم يوما من العطلة السنوية المؤدى عنها تستفيد منها العاملة المنزلية؟",
+      "category": "autre loi (travail domestique)",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "16",
+          "text_contains": "عطلة سنوية مدفوعة الأجر"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_2_clean.txt Art. 25"
+      ]
+    },
+    {
+      "id": "Q24",
+      "question": "ما هي مدة الراحة الأسبوعية للعاملة المنزلية؟",
+      "category": "autre loi (travail domestique)",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "14",
+          "text_contains": "راحة أسبوعية لا تقل عن 24 ساعة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_2_clean.txt Art. 25"
+      ]
+    },
+    {
+      "id": "Q25",
+      "question": "ما هي شروط الحصول على راتب الشيخوخة؟",
+      "category": "sécurité sociale",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "53",
+          "text_contains": "ألف وثلاثمائة وعشرين"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 9,
+      "graph_articles": [
+        "member_1_structured.txt Art. 47",
+        "member_1_structured.txt Art. 53 مكرر",
+        "member_1_structured.txt Art. 77 مكرر",
+        "member_4.cleaned.txt Art. 526"
+      ]
+    },
+    {
+      "id": "Q26",
+      "question": "ما هو تعريف حادثة الشغل؟",
+      "category": "sécurité sociale",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "3",
+          "text_contains": "تعتبر حادثة شغل"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_1_structured.txt Art. 39",
+        "member_3_cleaned_,.txt Art. 32"
+      ]
+    },
+    {
+      "id": "Q27",
+      "question": "Quelle est la durée légale du travail par semaine dans les activités non agricoles ?",
+      "category": "question en français",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "184"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 11,
+      "graph_articles": [
+        "member_2_clean.txt Art. 25",
+        "member_3_cleaned_,.txt Art. 203",
+        "member_3_cleaned_,.txt Art. 362"
+      ]
+    },
+    {
+      "id": "Q14",
+      "question": "ما هي عقوبة السرقة في القانون الجنائي؟",
+      "category": "hors corpus (test de robustesse)",
+      "expected_sources": [],
+      "vector": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "rag_kg": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_1_structured.txt Art. 3",
+        "member_3_cleaned_,.txt Art. 143",
+        "member_3_cleaned_,.txt Art. 184",
+        "member_3_cleaned_,.txt Art. 187",
+        "member_3_cleaned_,.txt Art. 188"
+      ]
+    },
+    {
+      "id": "Q28",
+      "question": "ما هي شروط الحصول على رخصة السياقة؟",
+      "category": "hors corpus (test de robustesse)",
+      "expected_sources": [],
+      "vector": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "rag_kg": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_1_structured.txt Art. 22",
+        "member_1_structured.txt Art. 48",
+        "member_1_structured.txt Art. 50",
+        "member_1_structured.txt Art. 53",
+        "member_4.cleaned.txt Art. 482"
+      ]
+    },
+    {
+      "id": "Q29",
+      "question": "كيف يمكن تسجيل شركة تجارية في السجل التجاري؟",
+      "category": "hors corpus (test de robustesse)",
+      "expected_sources": [],
+      "vector": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "rag_kg": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 136"
+      ]
+    },
+    {
+      "id": "Q30",
+      "question": "ما هي التعويضات القصيرة الأمد التي يعهد إلى الصندوق الوطني للضمان الاجتماعي بأدائها؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "1",
+          "text_contains": "التعويضات القصيرة الأمد"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_1_structured.txt Art. 53",
+        "member_1_structured.txt Art. 6"
+      ]
+    },
+    {
+      "id": "Q31",
+      "question": "هل يخضع سائقو النقل الطرقي المهنيون وجوبا لنظام الضمان الاجتماعي؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "2",
+          "text_contains": "بطاقة السائق المهني"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_1_structured.txt Art. 19",
+        "member_1_structured.txt Art. 3",
+        "member_2_clean.txt Art. 35",
+        "member_2_clean.txt Art. 71",
+        "member_2_clean.txt Art. 94"
+      ]
+    },
+    {
+      "id": "Q32",
+      "question": "على من لا يجري نظام الضمان الاجتماعي حسب القانون 02.24؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "3",
+          "text_contains": "القوات المسلحة الملكية"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_1_structured.txt Art. 6",
+        "member_2_clean.txt Art. 3"
+      ]
+    },
+    {
+      "id": "Q33",
+      "question": "كيف تحتسب مدد الاشتراك في نظام خاص أو عند مشغل معفى من الانخراط في الصندوق؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "4",
+          "text_contains": "نظام خاص"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_1_structured.txt Art. 53",
+        "member_4.cleaned.txt Art. 15",
+        "member_4.cleaned.txt Art. 2",
+        "member_4.cleaned.txt Art. 23",
+        "member_4.cleaned.txt Art. 25"
+      ]
+    },
+    {
+      "id": "Q34",
+      "question": "ما هي شروط إبرام التأمين الاختياري ومدة الاشتراكات المطلوبة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "5",
+          "text_contains": "1080 يوما"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_1_structured.txt Art. 46 المكرر"
+      ]
+    },
+    {
+      "id": "Q35",
+      "question": "من كم عضوا رسميا يتألف المجلس الإداري للصندوق الوطني للضمان الاجتماعي وما هي شروط المنع من العضوية؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "7",
+          "text_contains": "أربعة وعشرين عضوا رسميا"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_1_structured.txt Art. 12",
+        "member_1_structured.txt Art. 28",
+        "member_1_structured.txt Art. 68"
+      ]
+    },
+    {
+      "id": "Q36",
+      "question": "كم مرة ينعقد المجلس الإداري للصندوق الوطني للضمان الاجتماعي في السنة وكيف تتخذ قراراته؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "8",
+          "text_contains": "مرتين في السنة"
+        }
+      ],
+      "vector": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "rag_kg": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 9,
+      "graph_articles": [
+        "member_1_structured.txt Art. 12",
+        "member_1_structured.txt Art. 28",
+        "member_1_structured.txt Art. 68",
+        "member_5.txt Art. 28"
+      ]
+    },
+    {
+      "id": "Q37",
+      "question": "ما هو أجل تبليغ قرارات المجلس الإداري إلى الإدارة وأجل البت الوزاري؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "10",
+          "text_contains": "خمسة عشر يوما"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 5,
+      "graph_articles": []
+    },
+    {
+      "id": "Q38",
+      "question": "ما هي التزامات المشغل تجاه الصندوق الوطني للضمان الاجتماعي عند تشغيل الأجراء؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "15",
+          "text_contains": "رقم انخراطه"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_2_clean.txt Art. 72"
+      ]
+    },
+    {
+      "id": "Q39",
+      "question": "ما الفرق في الاختصاص بين اللجنة الجهوية واللجنة الوطنية للطعون من حيث عدد الأجراء والخصاص في كتلة الأجور؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "16 المكرر",
+          "text_contains": "500 أجير"
+        },
+        {
+          "source_file": "member_1_structured.txt",
+          "article_number": "16 المكرر مرتين",
+          "text_contains": "يتعدى 500 أجير"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 5,
+      "graph_articles": []
+    },
+    {
+      "id": "Q40",
+      "question": "ما هي نسبة العجز المطلوبة لكي يتمكن المصاب من طلب استرداد جزء من الإيراد العمري نقدا؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "118",
+          "text_contains": "عشرين في المائة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_1_structured.txt Art. 105",
+        "member_1_structured.txt Art. 42",
+        "member_1_structured.txt Art. 84"
+      ]
+    },
+    {
+      "id": "Q41",
+      "question": "ما هو آخر أجل لتقديم طلبات الاسترداد الجزئي أو تأسيس إيراد قابل للأيلولة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "120",
+          "text_contains": "الشهر الموالي"
+        }
+      ],
+      "vector": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "rag_kg": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_2_clean.txt Art. 149"
+      ]
+    },
+    {
+      "id": "Q42",
+      "question": "هل يستفيد ذوو الحقوق الأجانب لعامل أجنبي من أي تعويض إذا لم يكونوا مقيمين بالمغرب وقت وقوع الحادثة؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "122",
+          "text_contains": "غير مقيمين بالمغرب"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 32"
+      ]
+    },
+    {
+      "id": "Q43",
+      "question": "كم يعادل الرأسمال الممنوح للأجراء الأجانب ذوي حوادث الشغل إذا انتهى مقامهم بالمغرب؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "123",
+          "text_contains": "ثلاث مرات"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 184",
+        "member_4.cleaned.txt Art. 375"
+      ]
+    },
+    {
+      "id": "Q44",
+      "question": "على أي حد أدنى لا يمكن أن تقل الأجرة المعتمدة لتقدير التعويض عن حادثة شغل لأجير قاصر دون 18 سنة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "126",
+          "text_contains": "الحد القانوني للأجر"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 5,
+      "graph_articles": []
+    },
+    {
+      "id": "Q45",
+      "question": "ما هو الأجل الأقصى لتقديم عروض المصاريف والتعويضات من طرف المقاولة المؤمنة بعد شهادة الشفاء أو الوفاة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "134",
+          "text_contains": "ثلاثين يوما"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_1_structured.txt Art. 14",
+        "member_1_structured.txt Art. 37",
+        "member_1_structured.txt Art. 38",
+        "member_2_clean.txt Art. 133",
+        "member_2_clean.txt Art. 138"
+      ]
+    },
+    {
+      "id": "Q46",
+      "question": "ما حكم عدم رد المصاب أو ذوي حقوقه على عروض التأمين داخل الأجل القانوني؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "138",
+          "text_contains": "رفض ضمني"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_1_structured.txt Art. 48",
+        "member_1_structured.txt Art. 50",
+        "member_1_structured.txt Art. 53"
+      ]
+    },
+    {
+      "id": "Q47",
+      "question": "ما هي مدة التقادم إذا تغيب المصاب أو ذوو حقوقه عن حضور الجلسة الأولى بعد التوصل الصحيح بالاستدعاء؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "142",
+          "text_contains": "خمسة عشرة سنة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_2_clean.txt Art. 180",
+        "member_4.cleaned.txt Art. 561"
+      ]
+    },
+    {
+      "id": "Q48",
+      "question": "هل يمكن للمقاولة المؤمنة توقيف أداء الإيراد بدون أمر قضائي إذا رفض المصاب الفحص الطبي؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "148",
+          "text_contains": "بدون أمر من المحكمة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_2_clean.txt Art. 135",
+        "member_2_clean.txt Art. 149"
+      ]
+    },
+    {
+      "id": "Q49",
+      "question": "ما هي مدة أجل مراجعة الإيراد وما الذي يجب على المقاولة المؤمنة أداؤه في حالة انتكاس المصاب؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "145",
+          "text_contains": "الخمس سنوات"
+        },
+        {
+          "source_file": "member_2_clean.txt",
+          "article_number": "149",
+          "text_contains": "انتكاس المصاب"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_1_structured.txt Art. 22"
+      ]
+    },
+    {
+      "id": "Q50",
+      "question": "متى تصير التسوية الودية بين الغير والضحية نهائية في مواجهة الهيئة المكلفة بالتدبير؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "146",
+          "text_contains": "ستين يوما"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_2_clean.txt Art. 136",
+        "member_3_cleaned_,.txt Art. 84"
+      ]
+    },
+    {
+      "id": "Q51",
+      "question": "ما هو الأجل الأقصى لانخراط المشغلين وتسجيل مأجوريهم في التأمين الإجباري الأساسي عن المرض؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "147",
+          "text_contains": "12 شهرا"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_2_clean.txt Art. 35",
+        "member_2_clean.txt Art. 71",
+        "member_2_clean.txt Art. 94"
+      ]
+    },
+    {
+      "id": "Q52",
+      "question": "هل تخضع العاملات والعمال المنزليون لأحكام مدونة الشغل أم لقانون خاص ينظم تشغيلهم؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "4",
+          "text_contains": "العاملات أو العمال المنزليين"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_2_clean.txt Art. 2",
+        "member_2_clean.txt Art. 24"
+      ]
+    },
+    {
+      "id": "Q53",
+      "question": "ما هي شروط اعتبار الشخص أجيرا مشتغلا بمنزله في مدونة الشغل؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "8",
+          "text_contains": "أجراء مشتغلين بمنازلهم"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_2_clean.txt Art. 24",
+        "member_3_cleaned_,.txt Art. 184",
+        "member_4.cleaned.txt Art. 375"
+      ]
+    },
+    {
+      "id": "Q54",
+      "question": "ما هي العقوبة المالية المقررة على المشغل في حالة تسخير الأجراء قهرا أو جبرا؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "12",
+          "text_contains": "25.000 إلى 30.000 درهم"
+        }
+      ],
+      "vector": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "rag_kg": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "membre_6.txt Art. 10"
+      ]
+    },
+    {
+      "id": "Q55",
+      "question": "ما هي مدة فترة الاختبار بالنسبة للأطر والمستخدمين والعمال في العقود غير المحددة المدة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "14",
+          "text_contains": "ثلاثة أشهر"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 5,
+      "graph_articles": []
+    },
+    {
+      "id": "Q56",
+      "question": "في أي حالات يمكن إبرام عقد الشغل محدد المدة وما هي مدته القصوى في القطاعات غير الفلاحية؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "16",
+          "text_contains": "محددة المدة"
+        },
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "17",
+          "text_contains": "سنة قابلة للتجديد"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 203",
+        "member_3_cleaned_,.txt Art. 362"
+      ]
+    },
+    {
+      "id": "Q57",
+      "question": "هل تظل عقود الشغل والالتزامات قائمة لفائدة الأجراء في حال بيع المقاولة أو تغيير وضعيتها القانونية؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "19",
+          "text_contains": "تظل قائمة بين الأجراء"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 184",
+        "member_4.cleaned.txt Art. 375"
+      ]
+    },
+    {
+      "id": "Q58",
+      "question": "ما هو أجل إيداع الكفالة لدى صندوق الإيداع والتدبير وكيف يتم سحبها؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "28",
+          "text_contains": "خمسة عشر يوما"
+        },
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "29",
+          "text_contains": "سحب الكفالة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 0.5
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 0.5
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 26",
+        "member_3_cleaned_,.txt Art. 31",
+        "member_4.cleaned.txt Art. 483"
+      ]
+    },
+    {
+      "id": "Q59",
+      "question": "ما هو التعويض المستحق في حالة إنهاء عقد الشغل محدد المدة قبل حلول أجله دون خطإ جسيم أو قوة قاهرة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_3_cleaned_,.txt",
+          "article_number": "33",
+          "text_contains": "الأجور المستحقة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 43",
+        "member_3_cleaned_,.txt Art. 70",
+        "member_4.cleaned.txt Art. 532"
+      ]
+    },
+    {
+      "id": "Q60",
+      "question": "كم مرة يجب أداء الأجر للعمال والمستخدمين في الشهر حسب مدونة الشغل؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "363",
+          "text_contains": "مرتين في الشهر"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_4.cleaned.txt Art. 369",
+        "member_4.cleaned.txt Art. 375"
+      ]
+    },
+    {
+      "id": "Q61",
+      "question": "ما هو أجل أداء الأجر للأجير الذي يتقاضى أجره على أساس الساعة أو اليوم عند فصله أو مغادرته؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "365",
+          "text_contains": "الأربع والعشرين ساعة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 230",
+        "member_3_cleaned_,.txt Art. 78"
+      ]
+    },
+    {
+      "id": "Q62",
+      "question": "هل يجوز أداء الأجور يوم راحة الأجير وما هو الاستثناء المقرر في هذا الشأن؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "366",
+          "text_contains": "يمنع أداء الأجر يوم راحة الأجير"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 230"
+      ]
+    },
+    {
+      "id": "Q63",
+      "question": "ما هي التزامات المشغل بخصوص الإعلان عن دورية أداء الأجور وتسليم ورقة الأداء؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "368",
+          "text_contains": "يعلن في ملصق"
+        },
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "370",
+          "text_contains": "ورقة الأداء"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_1_structured.txt Art. 26",
+        "member_4.cleaned.txt Art. 369",
+        "member_4.cleaned.txt Art. 375"
+      ]
+    },
+    {
+      "id": "Q64",
+      "question": "ما هي المدة الدنيا للاحتفاظ بدفتر الأداء أو مستندات المحاسبة التي تقوم مقامه؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "373",
+          "text_contains": "سنتين من تاريخ إقفاله"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_1_structured.txt Art. 3"
+      ]
+    },
+    {
+      "id": "Q65",
+      "question": "ما هي الغرامة المالية المقررة عن مخالفة شروط أداء الأجور ومسك دفتر الأداء؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "375",
+          "text_contains": "300 درهم إلى 500 درهم"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 184",
+        "member_3_cleaned_,.txt Art. 187",
+        "member_3_cleaned_,.txt Art. 188",
+        "member_3_cleaned_,.txt Art. 189",
+        "member_3_cleaned_,.txt Art. 190"
+      ]
+    },
+    {
+      "id": "Q66",
+      "question": "هل يحق للمشغل الاحتفاظ لنفسه بمبالغ الحلوان المحصلة من الزبناء؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "376",
+          "text_contains": "يمنع على المشغل أن يستفيد"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 223",
+        "member_3_cleaned_,.txt Art. 225",
+        "member_3_cleaned_,.txt Art. 230",
+        "member_4.cleaned.txt Art. 380",
+        "member_4.cleaned.txt Art. 381"
+      ]
+    },
+    {
+      "id": "Q67",
+      "question": "ما هي دورية توزيع الحلوان وما التزام المشغل إذا لم يبلغ الحلوان الحد الأدنى القانوني للأجر؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "377",
+          "text_contains": "كل شهر على الأقل"
+        },
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "378",
+          "text_contains": "القسط المكمل"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 223",
+        "member_3_cleaned_,.txt Art. 225",
+        "member_3_cleaned_,.txt Art. 230",
+        "member_4.cleaned.txt Art. 380",
+        "member_4.cleaned.txt Art. 381"
+      ]
+    },
+    {
+      "id": "Q68",
+      "question": "ما هي الاستثناءات التي ترد على منع المقاصة بين الأجور وديون المشغل؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "385",
+          "text_contains": "الأدوات أو المعدات اللازمة للشغل"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 5,
+      "graph_articles": []
+    },
+    {
+      "id": "Q69",
+      "question": "ما هو الحد الأقصى لاقتطاع السلفة المالية من أجر الأجير؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "386",
+          "text_contains": "عشر الأجر"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 78",
+        "member_4.cleaned.txt Art. 388"
+      ]
+    },
+    {
+      "id": "Q70",
+      "question": "ما هي المبالغ التي تستثنى من وعاء احتساب الاقتطاع من الأجر؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "389",
+          "text_contains": "التعويضات العائلية"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_1_structured.txt Art. 20"
+      ]
+    },
+    {
+      "id": "Q71",
+      "question": "متى تتقادم الحقوق الناتجة عن عقود الشغل الفردية؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "395",
+          "text_contains": "سنتين"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 232"
+      ]
+    },
+    {
+      "id": "Q72",
+      "question": "هل يشترط عدد معين من الأجراء لتأسيس نقابة مهنية؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "398",
+          "text_contains": "بغض النظر عن عدد الأجراء"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_4.cleaned.txt Art. 414",
+        "member_4.cleaned.txt Art. 417"
+      ]
+    },
+    {
+      "id": "Q73",
+      "question": "ما هي مدة ممارسة المهنة المطلوبة للاحتفاظ بالعضوية النقابية بعد الانقطاع عنها؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "401",
+          "text_contains": "ستة أشهر"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_1_structured.txt Art. 39"
+      ]
+    },
+    {
+      "id": "Q74",
+      "question": "عن أي فترة يحق للنقابة مطالبة العضو المنسحب بأداء واجب الاشتراك؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_4.cleaned.txt",
+          "article_number": "402",
+          "text_contains": "الستة أشهر الموالية"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 5,
+      "graph_articles": []
+    },
+    {
+      "id": "Q75",
+      "question": "ما هو اختصاص القسم المتخصص في القضاء التجاري بمحكمة الاستئناف حسب المادة 74؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "74",
+          "text_contains": "القسم المتخصص في القضاء التجاري"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_2_clean.txt Art. 180"
+      ]
+    },
+    {
+      "id": "Q76",
+      "question": "ما هو اختصاص القسم المتخصص في القضاء الإداري بمحكمة الاستئناف حسب المادة 75؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "75",
+          "text_contains": "القسم المتخصص في القضاء الإداري"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_2_clean.txt Art. 13"
+      ]
+    },
+    {
+      "id": "Q77",
+      "question": "ما هي مدة العمل المطلوبة لقضاة الدرجة الاستثنائية للتقييد في لائحة الأهلية للترقية إلى الدرجة الممتازة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "فريدة",
+          "text_contains": "خمس سنوات"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_4.cleaned.txt Art. 569"
+      ]
+    },
+    {
+      "id": "Q78",
+      "question": "هل يخضع الصندوق الوطني للضمان الاجتماعي للمراقبة المالية للدولة وما طبيعته القانونية؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "6",
+          "text_contains": "مؤسسة عمومية"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_1_structured.txt Art. 1",
+        "member_1_structured.txt Art. 28",
+        "member_4.cleaned.txt Art. 2",
+        "member_4.cleaned.txt Art. 46",
+        "member_4.cleaned.txt Art. 47"
+      ]
+    },
+    {
+      "id": "Q79",
+      "question": "أين ينشر النظام الداخلي للصندوق الوطني للضمان الاجتماعي وكيف يصادق عليه؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "12",
+          "text_contains": "الجريدة الرسمية"
+        }
+      ],
+      "vector": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "rag_kg": {
+        "hit": 0.0,
+        "recall": 0.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_1_structured.txt Art. 17",
+        "member_1_structured.txt Art. 28",
+        "member_5.txt Art. 28"
+      ]
+    },
+    {
+      "id": "Q80",
+      "question": "ما هي الصلاحيات المخولة للمدير العام للصندوق الوطني للضمان الاجتماعي بخصوص الديون والزيادات؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "13",
+          "text_contains": "إعفاءات من الزيادات"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "member_1_structured.txt Art. 12",
+        "member_1_structured.txt Art. 68"
+      ]
+    },
+    {
+      "id": "Q81",
+      "question": "ما هو أجل تقديم التظلمات الإدارية في شأن نتائج المراقبة والتفتيش وأجل البت فيها؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "16",
+          "text_contains": "ستون (60) يوما"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_1_structured.txt Art. 17"
+      ]
+    },
+    {
+      "id": "Q82",
+      "question": "على أي أساس تحتسب أيام الاشتراك برسم نظام الضمان الاجتماعي وما حدها الأقصى الشهري؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "19",
+          "text_contains": "ستة وعشرين (26) يوما"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_1_structured.txt Art. 20",
+        "member_4.cleaned.txt Art. 15",
+        "member_4.cleaned.txt Art. 2",
+        "member_4.cleaned.txt Art. 23",
+        "member_4.cleaned.txt Art. 3"
+      ]
+    },
+    {
+      "id": "Q83",
+      "question": "ما مقدار الغرامة المطبقة عن كل مأجور لم يصرح به المشغل لدى الصندوق الوطني للضمان الاجتماعي؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "27",
+          "text_contains": "مائة بالمائة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 5,
+      "graph_articles": []
+    },
+    {
+      "id": "Q84",
+      "question": "كم عدد أيام التأمين المطلوبة لراتب الشيخوخة وما نسبته للمتوفر على 3240 يوما على الأقل؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "53",
+          "text_contains": "1320"
+        },
+        {
+          "source_file": "member_5.txt",
+          "article_number": "55",
+          "text_contains": "50 %"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 0.5
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 0.5
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 9,
+      "graph_articles": [
+        "member_1_structured.txt Art. 47",
+        "member_1_structured.txt Art. 53 مكرر",
+        "member_1_structured.txt Art. 77 مكرر",
+        "member_4.cleaned.txt Art. 526"
+      ]
+    },
+    {
+      "id": "Q85",
+      "question": "ما الفرق في الاختصاص بين اللجنة الجهوية واللجنة الوطنية للطعون في مجال الضمان الاجتماعي؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "16 المكرر",
+          "text_contains": "لا يتعدى 500 أجير"
+        },
+        {
+          "source_file": "member_5.txt",
+          "article_number": "16 المكرر مرتين",
+          "text_contains": "يتعدى 500 أجير"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 5,
+      "graph_articles": []
+    },
+    {
+      "id": "Q86",
+      "question": "هل يمكن تقديم الطعن في نتائج المراقبة والتفتيش أمام المحاكم واللجان في آن واحد؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "16 المكرر خمس مرات",
+          "text_contains": "لا يمكن تقديم الطعن"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_4.cleaned.txt Art. 443"
+      ]
+    },
+    {
+      "id": "Q87",
+      "question": "كيف يتم تقديم الطلبات والوثائق المنصوص عليها في الفصل 69 المكرر إلى الصندوق؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "69 المكرر",
+          "text_contains": "بطريقة إلكترونية"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 5,
+      "graph_articles": []
+    },
+    {
+      "id": "Q88",
+      "question": "ما هي الموارد المدرجة في باب الموارد لميزانية نظام الضمان الاجتماعي؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "18",
+          "text_contains": "واجبات الاشتراك"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_2_clean.txt Art. 68"
+      ]
+    },
+    {
+      "id": "Q89",
+      "question": "وفق أي قانون يباشر الصندوق الوطني للضمان الاجتماعي تحصيل ديونه العمومية؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "member_5.txt",
+          "article_number": "28",
+          "text_contains": "15.97"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_1_structured.txt Art. 13",
+        "member_1_structured.txt Art. 9",
+        "member_5.txt Art. 1",
+        "member_5.txt Art. 13",
+        "member_5.txt Art. 9"
+      ]
+    },
+    {
+      "id": "Q90",
+      "question": "كيف يعرّف القانون التنظيمي رقم 97.15 الإضراب؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "2",
+          "text_contains": "توقف جماعي عن العمل"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "membre_6.txt Art. 29"
+      ]
+    },
+    {
+      "id": "Q91",
+      "question": "ما حكم الإضراب لأهداف سياسية أو الدعوة إليه خلافا لأحكام القانون التنظيمي؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "5",
+          "text_contains": "لأهداف سياسية ممنوعا"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "membre_6.txt Art. 29"
+      ]
+    },
+    {
+      "id": "Q92",
+      "question": "ما هو الأجل الواجب انصرامه بعد توصل المشغل بالملف المطلبي قبل اللجوء إلى الإضراب؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "7",
+          "text_contains": "ثلاثين (30) يوما"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "membre_6.txt Art. 22",
+        "membre_6.txt Art. 41"
+      ]
+    },
+    {
+      "id": "Q93",
+      "question": "هل يمكن للمشغل تشغيل عمال جدد لتعويض المضربين أثناء فترة الإضراب؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "10",
+          "text_contains": "يحل محل الأجراء المضربين"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "member_4.cleaned.txt Art. 543",
+        "membre_6.txt Art. 34",
+        "membre_6.txt Art. 37"
+      ]
+    },
+    {
+      "id": "Q94",
+      "question": "ما حكم التوقف المدبر عن العمل بالتناوب وبكيفية متتالية بين فئات مهنية؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "12",
+          "text_contains": "بالتناوب وبكيفية متتالية"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 10,
+      "graph_articles": [
+        "member_1_structured.txt Art. الأولى",
+        "member_3_cleaned_,.txt Art. 203",
+        "member_3_cleaned_,.txt Art. 239",
+        "member_3_cleaned_,.txt Art. 352",
+        "membre_6.txt Art. 39"
+      ]
+    },
+    {
+      "id": "Q95",
+      "question": "هل يستفيد الأجراء المشاركون في الإضراب من الأجر عن مدة إضرابهم؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "14",
+          "text_contains": "لا يمكنهم الاستفادة من الأجر"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 41"
+      ]
+    },
+    {
+      "id": "Q96",
+      "question": "ما النصاب القانوني لانعقاد الجمع العام للأجراء لاتخاذ قرار الإضراب على صعيد مقاولة؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "16",
+          "text_contains": "ثلاثة أرباع (3/4)"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 6,
+      "graph_articles": [
+        "member_3_cleaned_,.txt Art. 67"
+      ]
+    },
+    {
+      "id": "Q97",
+      "question": "ما هو أجل تبليغ المشغل بقرار الإضراب ومتى يخفض هذا الأجل إلى خمسة أيام؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "18",
+          "text_contains": "خمسة عشر (15) يوما"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 9,
+      "graph_articles": [
+        "member_1_structured.txt Art. 17",
+        "member_1_structured.txt Art. 23",
+        "membre_6.txt Art. 22",
+        "membre_6.txt Art. 7"
+      ]
+    },
+    {
+      "id": "Q98",
+      "question": "ما هو الأجل الأقصى لتعيين مفوض قضائي لمعاينة ظروف سير الإضراب بناء على طلب؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "21",
+          "text_contains": "48 ساعة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "membre_6.txt Art. 18",
+        "membre_6.txt Art. 41",
+        "membre_6.txt Art. الأولى"
+      ]
+    },
+    {
+      "id": "Q99",
+      "question": "ما هو الأجل الأدنى للانتظار قبل اتخاذ قرار إضراب جديد حول المطالب نفسها بعد إنهاء الإضراب باتفاق؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "23",
+          "text_contains": "سنة على الأقل"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "membre_6.txt Art. 41",
+        "membre_6.txt Art. الأولى"
+      ]
+    },
+    {
+      "id": "Q100",
+      "question": "هل يجوز للأجراء المضربين احتلال أماكن العمل خلال مدة سريان الإضراب؟",
+      "category": "langage courant",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "27",
+          "text_contains": "احتلال أماكن العمل"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "membre_6.txt Art. 34",
+        "membre_6.txt Art. 37"
+      ]
+    },
+    {
+      "id": "Q101",
+      "question": "متى يمكن لرئيس الحكومة منع الإضراب أو وقفه ومتى يمكن تعليقه بأمر من قاضي المستعجلات؟",
+      "category": "plusieurs articles",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "28",
+          "text_contains": "كوارث طبيعية"
+        },
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "29",
+          "text_contains": "تهديد النظام العام"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "membre_6.txt Art. 18",
+        "membre_6.txt Art. الأولى"
+      ]
+    },
+    {
+      "id": "Q102",
+      "question": "ما هو أجل إشعار الجهات المعنية بقرار الإضراب في المرافق العمومية؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "32",
+          "text_contains": "سبعة (7) أيام"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 7,
+      "graph_articles": [
+        "membre_6.txt Art. 22",
+        "membre_6.txt Art. 7"
+      ]
+    },
+    {
+      "id": "Q103",
+      "question": "ما هي الفئات التي لا يمكنها ممارسة حق الإضراب حسب المادة 33؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "33",
+          "text_contains": "القضاة وقضاة المحاكم المالية"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "membre_6.txt Art. 18",
+        "membre_6.txt Art. 36",
+        "membre_6.txt Art. 41"
+      ]
+    },
+    {
+      "id": "Q104",
+      "question": "ما الشرط الأساسي لممارسة حق الإضراب في المرافق الحيوية كالمؤسسات الصحية والمحاكم؟",
+      "category": "article précis",
+      "expected_sources": [
+        {
+          "source_file": "membre_6.txt",
+          "article_number": "34",
+          "text_contains": "حد أدنى من الخدمة"
+        }
+      ],
+      "vector": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "rag_kg": {
+        "hit": 1.0,
+        "recall": 1.0
+      },
+      "vector_context_chunks": 5,
+      "rag_kg_context_chunks": 8,
+      "graph_articles": [
+        "membre_6.txt Art. 10",
+        "membre_6.txt Art. 44",
+        "membre_6.txt Art. الأولى"
+      ]
+    }
+  ]
+}

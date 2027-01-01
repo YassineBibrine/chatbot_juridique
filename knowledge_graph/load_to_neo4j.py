@@ -6,6 +6,7 @@ import argparse
 import json
 import os
 import re
+from collections import defaultdict
 from pathlib import Path
 from typing import Iterable
 
@@ -48,6 +49,28 @@ def law_id(law_name: str, source_file: str) -> tuple[str, str | None]:
 
 def article_id(law_key: str, article_number: str) -> str:
     return f"{law_key}_{clean_id(str(article_number))}"
+
+
+def build_article_node_ids(articles: Iterable[dict]) -> dict[str, str]:
+    grouped_ids: dict[str, list[str]] = defaultdict(list)
+    base_ids: dict[str, str] = {}
+    for article in articles:
+        legacy_id = str(article["article_id"])
+        law_name = str(article.get("law_name") or "").strip()
+        source_file = str(article.get("source_file") or "").strip()
+        law_key, _ = law_id(law_name, source_file)
+        base_id = article_id(law_key, str(article.get("article_number") or ""))
+        base_ids[legacy_id] = base_id
+        grouped_ids[base_id].append(legacy_id)
+
+    return {
+        legacy_id: (
+            base_id
+            if len(grouped_ids[base_id]) == 1
+            else f"{base_id}__{clean_id(legacy_id)}"
+        )
+        for legacy_id, base_id in base_ids.items()
+    }
 
 
 def ontology_entity_label(entity_type: str) -> tuple[str, str]:
@@ -97,8 +120,10 @@ def reset_database(tx) -> None:
 
 
 def load_laws_and_articles(tx, articles: Iterable[dict]) -> dict[str, str]:
+    articles = list(articles)
     article_by_legacy_id: dict[str, str] = {}
     laws: dict[str, dict] = {}
+    node_ids = build_article_node_ids(articles)
 
     for article in articles:
         law_name = str(article.get("law_name") or "").strip()
@@ -138,7 +163,7 @@ def load_laws_and_articles(tx, articles: Iterable[dict]) -> dict[str, str]:
         source_file = str(article.get("source_file") or "").strip()
         law_key, _ = law_id(law_name, source_file)
         number = str(article.get("article_number") or "").strip()
-        id_article = article_id(law_key, number)
+        id_article = node_ids[legacy_id]
         article_by_legacy_id[legacy_id] = id_article
         designation = "الفصل" if "فصل" in str(article.get("text", "")[:40]) else "المادة"
 
@@ -174,14 +199,11 @@ def load_entities_by_chunk(
     tx,
     entity_rows: Iterable[dict],
     articles: Iterable[dict],
+    article_by_legacy_id: dict[str, str],
 ) -> int:
     article_id_by_chunk: dict[str, str] = {}
     for article in articles:
-        law_name = str(article.get("law_name") or "").strip()
-        source_file = str(article.get("source_file") or "").strip()
-        law_key, _ = law_id(law_name, source_file)
-        number = str(article.get("article_number") or "").strip()
-        id_article = article_id(law_key, number)
+        id_article = article_by_legacy_id[str(article["article_id"])]
         for chunk_id in article.get("chunk_ids") or []:
             article_id_by_chunk[str(chunk_id)] = id_article
 
@@ -325,6 +347,7 @@ def main() -> int:
                 load_entities_by_chunk,
                 entity_rows,
                 articles,
+                article_map,
             )
             relation_count = session.execute_write(
                 load_valid_references,

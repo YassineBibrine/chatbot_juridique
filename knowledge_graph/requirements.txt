@@ -1,3 +1,5 @@
 pydantic
 requests
 neo4j
+chromadb
+sentence-transformers
