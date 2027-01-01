@@ -1,2 +1,3 @@
 pydantic
 requests
+neo4j
